@@ -1,18 +1,625 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27 06:15:51",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28 07:10:27",
   "articles": [
     {
-      "board": "Stock",
-      "title": "[新聞] 麥肯錫報告：台灣半導體優勢不只工時長，",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798257390.A.416.html",
-      "author": "leepingyo",
+      "board": "Gossiping",
+      "title": "Fw: [公告] 1/1 停機公告",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798338301.A.A76.html",
+      "author": "BigCat",
       "snapshots": [
         {
-          "time": "06:15",
+          "time": "07:10",
+          "push_count": 22,
+          "comment_count": 43,
+          "push_n": 24,
+          "boo_n": 2
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 22,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "nowitzkixd",
+          "content": "頂"
+        },
+        {
+          "type": "推",
+          "user": "lpbrother",
+          "content": "終於要大改了嗎？"
+        },
+        {
+          "type": "推",
+          "user": "harrybbs",
+          "content": "#1hB-I-zx (Record) 人次一年腰斬"
+        },
+        {
+          "type": "推",
+          "user": "RognerLiu",
+          "content": "推"
+        },
+        {
+          "type": "推",
+          "user": "Forcast",
+          "content": "沒錢"
+        },
+        {
+          "type": "推",
+          "user": "downloadboy",
+          "content": "GG"
+        },
+        {
+          "type": "推",
+          "user": "gilbertchen8",
+          "content": "推"
+        },
+        {
+          "type": "推",
+          "user": "marke18",
+          "content": "QQ"
+        },
+        {
+          "type": "推",
+          "user": "l98",
+          "content": "如果是要動資料庫的東西，你要怎麼熱更新?"
+        },
+        {
+          "type": "推",
+          "user": "okichan",
+          "content": "國家機器動得很厲害"
+        },
+        {
+          "type": "推",
+          "user": "xyhs",
+          "content": "推"
+        },
+        {
+          "type": "推",
+          "user": "johnhmj",
+          "content": "悲慟痛心崩潰"
+        },
+        {
+          "type": "推",
+          "user": "ralfeistein",
+          "content": "https://i.imgur.com/TnTZaZL.jpg"
+        },
+        {
+          "type": "推",
+          "user": "wwwhineta",
+          "content": "天崩地裂"
+        },
+        {
+          "type": "推",
+          "user": "Takhisis",
+          "content": "看完跨年睡一整天 醒來吃完飯就好了"
+        },
+        {
+          "type": "推",
+          "user": "L1ON",
+          "content": "=="
+        },
+        {
+          "type": "推",
+          "user": "LeafLu",
+          "content": "芥末日"
+        },
+        {
+          "type": "推",
+          "user": "razan",
+          "content": "塊陶"
+        },
+        {
+          "type": "推",
+          "user": "ha0118",
+          "content": "◢▆▅▄崩╰(〒皿〒)╯潰▄▅▆◣"
+        },
+        {
+          "type": "推",
+          "user": "Cuchulainn",
+          "content": "悲報"
+        }
+      ],
+      "content": "※ [本文轉錄自 SYSOP 看板 #1hC7Rb8b ]\n\n作者: wens (文思) 看板: SYSOP\n標題: [公告] 1/1 停機公告\n時間: Sun Dec 27 10:24:35 2026\n\n本站計畫於 1/1 白天進行系統更新。\n\n預計停機時間: 11:00 ~ 18:00\n\n停機期間 批踢踢 及 網頁版 將無法使用。\n\n批踢踢兔不受影響，將照常服務。\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 140.112.30.76 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/SYSOP/M.1798338277.A.225.html\n※ wens:轉錄至看板 Announce                                        12/27 10:24\n\n※ 發信站: 批踢踢實業坊(ptt.cc)\n※ 轉錄者: BigCat (59.127.115.75 臺灣), 12/27/2026 10:25:00"
+    },
+    {
+      "board": "Gossiping",
+      "title": "[新聞] 快訊》黃國昌承諾不選2028正副總統 反問",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798440534.A.58D.html",
+      "author": "Skyblueway",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 21,
+          "comment_count": 67,
+          "push_n": 27,
+          "boo_n": 7
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 21,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "mclarenjpn",
+          "content": "1樓很生氣"
+        },
+        {
+          "type": "推",
+          "user": "ME13",
+          "content": "1樓預言家 先卡位"
+        },
+        {
+          "type": "推",
+          "user": "LoveMakeLove",
+          "content": "誰理你"
+        },
+        {
+          "type": "推",
+          "user": "flicker36",
+          "content": "情勒喔"
+        },
+        {
+          "type": "推",
+          "user": "amfive",
+          "content": "我超期待2028鄭麗文跑去跟賴清德牽手"
+        },
+        {
+          "type": "推",
+          "user": "betweenus020",
+          "content": "我賭鄭麗文不敢"
+        },
+        {
+          "type": "推",
+          "user": "LYS5566",
+          "content": "任一路人 民調隨便也贏鄭麗文"
+        },
+        {
+          "type": "推",
+          "user": "teleoldmom",
+          "content": "屌！"
+        },
+        {
+          "type": "推",
+          "user": "opticalman",
+          "content": "鄭或許傾向藍綠和比藍白合勝算大"
+        },
+        {
+          "type": "推",
+          "user": "fzrpower",
+          "content": "老K到現在還沒有徹底檢討，感覺得過且過"
+        },
+        {
+          "type": "推",
+          "user": "levelesin",
+          "content": "一樓枕頭哪買的感覺很好夢"
+        },
+        {
+          "type": "推",
+          "user": "opticalman",
+          "content": "老k不覺的會贏乾脆禮讓給賴，天天聽到"
+        },
+        {
+          "type": "推",
+          "user": "abc0922001",
+          "content": "國民黨的老人會讓女人當總統嗎?"
+        },
+        {
+          "type": "推",
+          "user": "sleepyrat",
+          "content": "不要分那麼細，兩個都是臥底~"
+        },
+        {
+          "type": "推",
+          "user": "cisyong",
+          "content": "2028藍綠合的機會很大，鄭當副總統也不錯"
+        },
+        {
+          "type": "推",
+          "user": "Baihao0501",
+          "content": "當然不能啊 鄭麗文要選啊"
+        },
+        {
+          "type": "推",
+          "user": "scum5566",
+          "content": "深綠鄭粉又在替鄭麗文抱不平了嗎"
+        },
+        {
+          "type": "推",
+          "user": "gremon131",
+          "content": "他對自己政治能量有自知之明，能撈點湯"
+        },
+        {
+          "type": "推",
+          "user": "shenmue1001",
+          "content": "廢話 怯戰昌出來就是穩輸 不敢選說"
+        },
+        {
+          "type": "推",
+          "user": "ZhouGongJin",
+          "content": "問題是黃出來也不會上啊，跟樓下宣佈"
+        }
+      ],
+      "content": "Newtalk\n\n快訊》黃國昌承諾不選2028正副總統 反問鄭麗文「能做相同承諾嗎？」\n\n政治 周煊惠\n\n民眾黨主席黃國昌日前宣布將捐出總統大選提名門票，向社會公開徵才，找出最好人選。黃\n國昌今（28日）更進一步承諾，自己不會列在2028總統、副總統選票上，並強調民眾黨會盡\n力在明年3月推出最強人選，也呼籲國民黨比照辦理，讓兩黨人選坐下來規劃2028年選舉，\n並反問國民黨主席鄭麗文能否作出相同承諾。\n\n黃國昌中午接受YouTube頻道九八新聞台節目《菁彩12點》主持人尹乃菁專訪，談及國民黨\n中央持續歇業，他直接說，不只把總統門票捐出來，「為了促成藍白合，我黃國昌絕對不會\n在那張選票上」，然後明年3月時，會用最大力量找出民眾黨最棒的人、國民黨也找個最棒\n的人，明年3月同時把人選提出來，讓他們坐下來規劃2028選舉。\n\n「我今天公開在這邊做這個承諾，中國國民黨主席可以做這個承諾嗎？」黃國昌稱，大家猜\n來猜去、搞來搞去，都只問一個問題，做大事的人不要有私心，搞宮廷文化，不僅他很累，\n支持者也很累。\n\n黃國昌也提到，他支持前台中市長盧秀燕等人的主張，但若過度評論，恐怕對促成合作及相\n關人士都沒有幫助。他批國民黨中央至今持續「以拖待變」，並強調民眾黨仍會照自己的步\n調前進。至於立委補選是否各區都提名，他表示，有好人才就會推出，但「不會為提而提」\n。\n\nhttps://newtalk.tw/news/view/2026-12-28/1079091\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 27.242.64.210 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Gossiping/M.1798440534.A.58D.html"
+    },
+    {
+      "board": "Gossiping",
+      "title": "[問卦] 郭書瑤 怎麼穿這樣 宣導連假交通資訊",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798440655.A.897.html",
+      "author": "f12345678900",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 21,
+          "comment_count": 20,
+          "push_n": 12,
+          "boo_n": 2
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 21,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "losel",
+          "content": "我勸你.jpg"
+        },
+        {
+          "type": "推",
+          "user": "SUMPO",
+          "content": "駕駛都迪哥"
+        },
+        {
+          "type": "推",
+          "user": "XDDXDD",
+          "content": "整個播完都不知道在講佘 看得倒是很清楚XD"
+        },
+        {
+          "type": "推",
+          "user": "windowdoor",
+          "content": "不是封奶了嗎？"
+        },
+        {
+          "type": "推",
+          "user": "amfive",
+          "content": "會撕回數票嗎？"
+        },
+        {
+          "type": "推",
+          "user": "ramirez",
+          "content": "全時解放!"
+        },
+        {
+          "type": "推",
+          "user": "c24253994",
+          "content": "我勸你"
+        },
+        {
+          "type": "推",
+          "user": "QoGIVoQ",
+          "content": "要露不露的"
+        },
+        {
+          "type": "推",
+          "user": "sleepyrat",
+          "content": "就是要你一看再看"
+        },
+        {
+          "type": "推",
+          "user": "losel",
+          "content": "前陣子才有一個說要封奶的跑去唱廟會"
+        },
+        {
+          "type": "推",
+          "user": "tools",
+          "content": "我本來想斥責的"
+        },
+        {
+          "type": "推",
+          "user": "jimmytaipei",
+          "content": "懂事的女孩"
+        },
+        {
+          "type": "→",
+          "user": "alonso18",
+          "content": "不要多管閒事"
+        },
+        {
+          "type": "→",
+          "user": "a27588679",
+          "content": "中路大開"
+        },
+        {
+          "type": "→",
+          "user": "kuosambition",
+          "content": "不要跟她拚拳，試著切她中路!!"
+        },
+        {
+          "type": "→",
+          "user": "kuosambition",
+          "content": "沒有封起來的奶，只有給不起的價!!"
+        },
+        {
+          "type": "→",
+          "user": "XDDXDD",
+          "content": "看惹5遍惹裡面內容是在講佘XD"
+        },
+        {
+          "type": "→",
+          "user": "e2699096",
+          "content": "缺錢了"
+        },
+        {
+          "type": "噓",
+          "user": "k385476916",
+          "content": "怎麼了ㄇ"
+        },
+        {
+          "type": "噓",
+          "user": "GKKR",
+          "content": "直接貼圖不會"
+        }
+      ],
+      "content": "https://reurl.cc/Nnpb76\n\n連假高速公路資訊宣導\n\n這類公家機關的宣導影片\n\n不是都會穿得更保守穩重嗎?\n\n怎麼穿得好像要去三金典禮\n\n真的蠻微妙的XD\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 220.129.192.211 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Gossiping/M.1798440655.A.897.html\n\n不是阿 這就影片\n截圖貼上來就有點太直接w\n※ 編輯: f12345678900 (220.129.192.211 臺灣), 12/28/2026 14:54:04"
+    },
+    {
+      "board": "Stock",
+      "title": "[閒聊] 2026/12/28 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798437608.A.F16.html",
+      "author": "laptic",
+      "snapshots": [
+        {
+          "time": "07:10",
           "push_count": 100,
-          "comment_count": 277,
-          "push_n": 134,
+          "comment_count": 958,
+          "push_n": 488,
+          "boo_n": 55
+        },
+        {
+          "time": "07:10",
+          "push_count": 100,
+          "comment_count": 958,
+          "push_n": 488,
+          "boo_n": 55
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 100,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "davie11333",
+          "content": "聽訓"
+        },
+        {
+          "type": "推",
+          "user": "c1951",
+          "content": "https://reurl.cc/ll9k3Y  中國性愛機器人讓誰破防?"
+        },
+        {
+          "type": "推",
+          "user": "house911",
+          "content": "來囉"
+        },
+        {
+          "type": "推",
+          "user": "svool",
+          "content": "幹幹幹轉多了"
+        },
+        {
+          "type": "推",
+          "user": "cool189",
+          "content": "GG殺屁啊"
+        },
+        {
+          "type": "推",
+          "user": "jenchieh5",
+          "content": "翻多？？？？？？"
+        },
+        {
+          "type": "推",
+          "user": "pttstock",
+          "content": "翻多!"
+        },
+        {
+          "type": "推",
+          "user": "wheat1130",
+          "content": "https://i.meee.com.tw/okUrSyd.jpg"
+        },
+        {
+          "type": "推",
+          "user": "qweertyui891",
+          "content": "午安大爆崩"
+        },
+        {
+          "type": "推",
+          "user": "talesh35624",
+          "content": "丸"
+        },
+        {
+          "type": "推",
+          "user": "jmcgow11",
+          "content": "開始做多？？？"
+        },
+        {
+          "type": "推",
+          "user": "a069275235",
+          "content": "翻多啦"
+        },
+        {
+          "type": "推",
+          "user": "sloth5566",
+          "content": "翻多啦"
+        },
+        {
+          "type": "推",
+          "user": "moses801",
+          "content": "幹 老蘇翻多"
+        },
+        {
+          "type": "推",
+          "user": "MoneyDay5566",
+          "content": "幹    老蘇做多"
+        },
+        {
+          "type": "推",
+          "user": "galleon2000",
+          "content": "老蘇要做多啦~"
+        },
+        {
+          "type": "推",
+          "user": "asxu31",
+          "content": "老蘇做多！"
+        },
+        {
+          "type": "推",
+          "user": "CHOOSEONE",
+          "content": "哇靠箭頭向上了"
+        },
+        {
+          "type": "推",
+          "user": "yillusionwei",
+          "content": "完蛋了 老蘇要做多了"
+        },
+        {
+          "type": "推",
+          "user": "czg",
+          "content": "翻多了"
+        }
+      ],
+      "content": "台　股　37870.34　▼169.68 (-0.45%)　5283.60億\n台指01　37980   　▼307    (-0.80%)　 58,174口\n櫃買指　　288.87　▼　1.35 (-0.47%)　1205.71億\n\n日盤\n\n台指期　自營商   -667 投信    -300 外資   +716\n台指選　自營商 +3,859 投信 -13,347 外資 +8,101\n\n上市\n\n漲停家數 (+10%) 16 (佳大、康普、中再保、和大、羅昇、惠特、穎漢、閎暉、虹光、\n                    瑞祺電通、基米-創、泰福-KY、富威電力、GOGOLOOK、聯昌、\n                    金萬林-創)\n跌停家數 (-10%)  7 (威盛、資拓宏宇、資通、華經、祥碩、北極星藥業-KY、事欣科)\n\n上櫃\n\n漲停家數 (+10%) 21\n跌停家數 (-10%) 20\n\n成交量排行：主動中信台灣收益、群益臺灣加權正2、元大台灣50正2、\n　　　　　　元大台灣50反1、中信金\n成交值排行：台積電、聯發科、盟立、欣興、世芯-KY\n資料來源：臺灣證券交易所、臺灣期貨交易所、中央社\n\n--\n\nhttps://pbs.twimg.com/media/HaigHV5bwAAGciZ.jpg\n\n作者：@toketa15\n\n將凌冽的寒意都拒之門外，放一首輕快的樂曲，安然地享受這個特別的冬夜吧！\n\nhttps://i.imgur.com/eOlBrRx.jpeg\nhttps://i.imgur.com/vxI1WaO.jpeg\n\n--\n\n東風夜放花千樹，更吹落，星如雨。寶馬雕車香滿路。\n鳳簫聲動，玉壺光轉，一夜魚龍舞。\n蛾兒雪柳黃金縷，笑語盈盈暗香去。\n眾裡尋他千百度，驀然回首，那人卻在燈火闌珊處。\n　　　　　　　　　　　　　　　　　　　　　　　——【宋】辛棄疾《青玉案・元夕》\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 180.74.218.213 (馬來西亞)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798437608.A.F16.html\n※ 編輯: laptic (180.74.218.213 馬來西亞), 12/28/2026 14:04:50"
+    },
+    {
+      "board": "Stock",
+      "title": "[新聞] 大陸微短劇超夯 九成業者仍賠錢 觀眾注意",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798419806.A.514.html",
+      "author": "d8917936",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 100,
+          "comment_count": 495,
+          "push_n": 213,
+          "boo_n": 19
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 100,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "firemothra",
+          "content": "到底誰在看這種東西"
+        },
+        {
+          "type": "推",
+          "user": "q22w",
+          "content": "不意外吧 一堆人搶這市場 加上中國內卷風氣"
+        },
+        {
+          "type": "推",
+          "user": "Kai877",
+          "content": "真的好看啊 我已經看好幾部了"
+        },
+        {
+          "type": "推",
+          "user": "kenro",
+          "content": "AI劇會取代掉這種短劇，長劇也會慢慢侵蝕"
+        },
+        {
+          "type": "推",
+          "user": "bruce20053",
+          "content": "蘇燦偷看我上廁所"
+        },
+        {
+          "type": "推",
+          "user": "s555666",
+          "content": "這種打發時間用的，你會想要掏出多少錢去看？"
+        },
+        {
+          "type": "推",
+          "user": "compass1005",
+          "content": "劇情看完就忘 不然就是重複性高"
+        },
+        {
+          "type": "推",
+          "user": "Dia149",
+          "content": "一定賠的啊量多管飽模式要怎麼賺"
+        },
+        {
+          "type": "推",
+          "user": "Muilie",
+          "content": "黃果最好看"
+        },
+        {
+          "type": "推",
+          "user": "j829637",
+          "content": "我家人都在看"
+        },
+        {
+          "type": "推",
+          "user": "bruce20053",
+          "content": "他洗澡把水往我這邊潑，你不知道他什麼意思"
+        },
+        {
+          "type": "推",
+          "user": "STi2011",
+          "content": "一個禮拜就膩了"
+        },
+        {
+          "type": "推",
+          "user": "sistar5566",
+          "content": "一堆人在看 我看過兒童青少年中老年人都在看"
+        },
+        {
+          "type": "推",
+          "user": "mecca",
+          "content": "台灣真的一堆無聊人在看QQ"
+        },
+        {
+          "type": "推",
+          "user": "arcticocean",
+          "content": "太卷了"
+        },
+        {
+          "type": "推",
+          "user": "qqq87112",
+          "content": "台灣手機網路是吃到飽"
+        },
+        {
+          "type": "推",
+          "user": "c1951",
+          "content": "做100部分99部虧損 剩下1部爆流量 把99部虧的補回來"
+        },
+        {
+          "type": "推",
+          "user": "cat654231",
+          "content": "目前都沒啥營養 讓國人每天看個幾小時虛度人生的"
+        },
+        {
+          "type": "推",
+          "user": "tomdavis",
+          "content": "沒看的才是少數XDDDD  外面小吃店桌上都配手機架了"
+        },
+        {
+          "type": "推",
+          "user": "as6633208",
+          "content": "捲爛掉了.."
+        }
+      ],
+      "content": "大陸微短劇超夯 九成業者仍賠錢 觀眾注意力分散、爆款率偏低是主因\n\nhttps://money.udn.com/money/story/5603/9965171?from=edn_subcatelist_cate\n\n2026/12/28 01:37:08\n經濟日報 記者黃雅慧／綜合報導\n\n大陸國家廣播電視總局數據顯示，今年前十個月，大陸全國上線微短劇近55萬部，是去年\n全年近16倍（年增幅約1,600%），其中AI劇超過94%。但多方報告顯示逾九成製作方仍處\n於虧損。\n\n另據最新發布「中國互聯網絡發展狀況統計報告」顯示，大陸微短劇海外應用程式（App\n）已突破300款，預計2026年出海規模將達60億至90億美元。DataEye研究院總監劉尊表示\n，截至目前，大陸微短劇出海劇目數已經超過30萬部。預估2026年，相比2025年約40億美\n元翻倍增長。\n\n就大陸國內用戶而言，濟南日報報業集團主辦的平台型新媒體「新黃河」報導，大陸全國\n微短劇累計用戶規模突破8.5億，月度活躍用戶數超過六億，微短劇上線數量暴漲使得觀\n眾注意力愈來愈分散。AI短劇剛興起時，大量中小團隊入局，但隨著規模擴大，卻陷入量\n愈大、收益愈低困局。\n\n多家報告顯示，短劇行業虧損率超過90%，「爆款率」僅約0.12%。中國微短劇發展報告\n2026顯示，2026年大陸微短劇市場規模約人民幣573億元，年增8%，其中AI劇是主力。\n\n熱鬧之下的現實是，98.7%的新劇半年內回不了本，全行業約95%製作方仍處在虧損狀態。\n\n值得注意的是，大陸AI短劇生產邁入工業化，央視報導，近期大陸最大微短劇產業綜合服\n務平台打造的生成式AI（AIGC）全球內容「超級工廠」在深圳光明區開園。該工廠總面積\n超8,000平方公尺，劃分出培訓實訓、產業孵化、商務運營等多功能區域，聚集大量上下\n游企業，實現從劇本創作、AI生產、內容優化到商業變現的全鏈條閉環，打通短劇出海的\n上下游。\n\n首批入駐園區的企業華科未來（深圳）信息技術負責人李孝玄表示，他們主攻大陸國內AI\n漫劇，今年已全面轉向出海。今年海外業務的比例已經占到90%。\n\n目前AI短劇生成速度更便宜、更快。漫森（深圳）文化傳媒首席執行官李振說，去年一部\n海外真人劇成本大概為20萬至30萬美元；今年一部AI短劇成本基本降到1萬美元左右。\n\nAI短劇重量不重質  作為AI應用的出口 但僅有5%製作方營利\n\n雖然降低傳統影視製作成本 但人物及劇情千篇一律 未來若無進步 消費者也不會買單\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 61.216.120.153 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798419806.A.514.html"
+    },
+    {
+      "board": "Stock",
+      "title": "[新聞] 川崎重工社長：人形機器人難取代專用設備",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798433673.A.B51.html",
+      "author": "wu73",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 100,
+          "comment_count": 453,
+          "push_n": 175,
           "boo_n": 13
         }
       ],
@@ -21,1546 +628,946 @@
       "top_comments": [
         {
           "type": "推",
-          "user": "DustToDust",
-          "content": "就殖民地"
+          "user": "sion1993",
+          "content": "2024才淘汰磁碟片的國家"
         },
         {
           "type": "推",
-          "user": "nash1314",
-          "content": "台灣半導體優勢，工時長 讚！台灣沒有過勞死 只有"
+          "user": "pantani",
+          "content": "是拿來取代操作設備的人"
         },
         {
           "type": "推",
-          "user": "Everforest",
-          "content": "美國人念了EE碩士會願意去工廠輪班嗎?"
-        },
-        {
-          "type": "推",
-          "user": "a069275235",
-          "content": "不可以 不可以 發瘋啦 亂講 你發瘋拉 嚴厲斥責"
-        },
-        {
-          "type": "推",
-          "user": "takeda3234",
-          "content": "24hr on call"
-        },
-        {
-          "type": "推",
-          "user": "RayTn",
-          "content": "低薪、高工時、奴、勞工低微；這人什麼都看出來了"
-        },
-        {
-          "type": "推",
-          "user": "qweraakk",
-          "content": "雖然台灣人工時長 但是薪水也不高啊"
-        },
-        {
-          "type": "推",
-          "user": "lepidoptera",
-          "content": "工時長 但是有錢啊"
-        },
-        {
-          "type": "推",
-          "user": "wu322016",
-          "content": "張先生早說過 優秀的技術人員及工程師 是最大的關鍵"
-        },
-        {
-          "type": "推",
-          "user": "vampirelin",
-          "content": "就刻在骨子裡的奴啊..."
-        },
-        {
-          "type": "推",
-          "user": "koumoushou",
-          "content": "在美國人眼裡是長工時低薪？"
-        },
-        {
-          "type": "推",
-          "user": "a28200266",
-          "content": "工時長 人工低 那不就是奴工嗎0.0"
-        },
-        {
-          "type": "推",
-          "user": "darkdogoblin",
-          "content": "不就台灣唯一的資源:人力"
-        },
-        {
-          "type": "推",
-          "user": "lipstick",
-          "content": "贏在肝 直接去問員工好嗎"
-        },
-        {
-          "type": "推",
-          "user": "hipab",
-          "content": "尋遍山外山，找遍水中水，誰能敵，東方的輪班。走遍"
-        },
-        {
-          "type": "推",
-          "user": "Skaterboi",
-          "content": "樓上的詩歌真有畫面"
-        },
-        {
-          "type": "推",
-          "user": "bunbunbun",
-          "content": "優勢就是奴 高級白人做不來"
-        },
-        {
-          "type": "推",
-          "user": "Kobe5210",
-          "content": "4樓中肯"
-        },
-        {
-          "type": "推",
-          "user": "ccjj8",
-          "content": "黑人棉花園不只工時長 待遇還低"
-        },
-        {
-          "type": "推",
-          "user": "rondox",
-          "content": "左猴會幫印尼看護爭權利，但覺得台灣奴工活該wwwwww"
-        }
-      ],
-      "content": "原文標題： 請勿刪減或自創標題，違者4-1處分，此行請刪除\n\n麥肯錫報告：台灣半導體優勢不只工時長，關鍵因素是這幾點\n\n原文連結： 網址超過一行，請用縮網址，連結不能點擊者板規 1-2-2 處分。\n\nhttps://www.storm.mg/article/11194616\n發布時間： 請勿張貼超過3天新聞\n\n12/26\n\n記者署名：\n原文內容：\n\n全球半導體產業即將迎來新一輪投資浪潮。麥肯錫全球研究院（McKinsey Global\nInstitute，MGI）2026年6月30日發布的研究指出，受人工智慧（AI）資料中心、運算設\n備、無線通訊、工業和汽車電子需求帶動，2030年全球半導體產業年營收預計將突破1.6\n兆美元（約新台幣52.9兆元），2030年前相關計畫投資規模約達1兆美元（約新台幣33兆\n元）。\n\n報告以台灣作為28奈米邏輯晶片晶圓廠的成本比較基準，指出台灣競爭優勢不僅來自完整\n的半導體供應鏈，還包含勞動生產力、建廠成本、投產速度和長期累積的製造經驗。相較\n之下，美國、歐洲吸引晶圓廠落地時，仍須面對結構性的生產成本差距。\n\n這項研究採用年產能40萬片、300毫米晶圓的代表性廠房模型，比較台灣、中國、美國與\n德國的全生命週期平均單位成本，未將稅負與直接補貼納入基準。\n\n台灣半導體產業的優勢究竟在哪裡？\n研究發現，半導體設備和原材料雖然占據大部分生產成本，但各地採購價格差異相對有限\n。真正拉開競爭差距的重點，是人力效率、廠房建設、能源價格與投產時間。\n\n在人力占台灣基準成本不到10%的情況下，人力因素卻能解釋美台總成本差距的約50%。研\n究將美台「人力成本差距」進一步拆解為薪資約75%、每小時生產力約20%，以及工時約5%\n。美國薪資較高是主要原因，而非單純因為台灣員工工作時間較長。\n\n另外，歐美建廠成本若不含設備，至少是台灣的2倍，初步投產時間也更長。晶圓廠從動\n工至初步投產，台灣和中國通常約需12至16個月；歐美通常約需24個月，而且這些時間均\n不包含設計與許可審批。\n\n建廠速度也關係到晶片產品的生命週期。當歐美新廠開始生產28奈米晶片時，亞洲既有業\n者可能早已回收部分投資，並累積多年良率改善經驗。\n\n台灣能源成本並非最低　美國價格較低\n台灣並非所有成本都占優勢。若以台灣能源價格為100作相對比較，德國約為130、中國約\n80、美國約60，顯示美國在這項成本上比台灣更具優勢。這是能源價格的相對比較，並非\n整體晶圓生產成本指數。\n\n報告也提醒，補貼可能縮小成本差距，供應鏈韌性、客戶距離和政策需求，同樣會影響投\n資決策。因此，基準模型的成本優勢不代表投資必然只流向台灣。\n\n心得/評論：\n\n不只有工時比人長\n你的薪資沒有比較高\n供應鏈密集、成本比較、建廠成本更低\n\n只是能源\n麥肯錫是認真的嗎？\n\n--\n先生不知何許人也，亦不詳其姓字。宅邊有五柳樹，因以為號焉。閒靜少言，不慕榮利。\n好讀書，不求甚解；每有會意，便欣然忘食。性嗜酒，家貧不能常得。\n親舊知其如此，或置酒而招之。造飲輒盡，期在必醉；既醉而退，\n曾不吝情去留。環堵蕭然，不蔽風日，短褐穿結，簞瓢屢空，晏如也。\n常著文章自娛，頗示己志。忘懷得失，以此自終。\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 59.124.115.133 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798257390.A.416.html"
-    },
-    {
-      "board": "Stock",
-      "title": "[新聞] 記憶體價格雪崩？DDR5單月暴跌16％ DRAMN",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798277277.A.D8F.html",
-      "author": "a0808996",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 100,
-          "comment_count": 271,
-          "push_n": 135,
-          "boo_n": 17
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 100,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "chou3321",
-          "content": "售完的是給資料中心的 給消費者的還在囤"
-        },
-        {
-          "type": "推",
-          "user": "verdandy",
-          "content": "把DRAM產能拿去做HBM但還是被訂滿吧"
-        },
-        {
-          "type": "推",
-          "user": "CRonaldo07",
-          "content": "HBM繼續高檔"
-        },
-        {
-          "type": "推",
-          "user": "ben108472",
-          "content": "漲500%跌16%"
-        },
-        {
-          "type": "推",
-          "user": "toole",
-          "content": "9美元還是去年3倍 漲超誇張的"
-        },
-        {
-          "type": "推",
-          "user": "jht",
-          "content": "記憶卡蛙掰掰"
-        },
-        {
-          "type": "推",
-          "user": "Brioni",
-          "content": "記憶體插在哪？答案是PCB"
-        },
-        {
-          "type": "推",
-          "user": "mily222222",
-          "content": "潘sir:不可能 絕對不可能"
-        },
-        {
-          "type": "推",
-          "user": "ayianayian",
-          "content": "記憶體 is over."
-        },
-        {
-          "type": "推",
-          "user": "Brioni",
-          "content": "每次循環都是記憶體衝高，其他接著跟漲，記憶體崩，"
-        },
-        {
-          "type": "推",
-          "user": "lifeterry",
-          "content": "現貨我看新聞跌三成了，但是光華價格不動，一堆人囤"
-        },
-        {
-          "type": "推",
-          "user": "good10740",
-          "content": "22年以太幣不能挖 開始去庫存 又來一次"
-        },
-        {
-          "type": "推",
-          "user": "HiuAnOP",
-          "content": "現貨 合約 庫存 這中間延遲很大的"
-        },
-        {
-          "type": "推",
-          "user": "Brioni",
-          "content": "記憶體繼續殺，台股有機會看到2字頭"
-        },
-        {
-          "type": "推",
-          "user": "yang0623",
-          "content": "是不是代表記憶體降價到底了？股價即將反轉？"
-        },
-        {
-          "type": "推",
-          "user": "PTTMAXQQ",
-          "content": "顯卡售轉租又擋中國走私"
-        },
-        {
-          "type": "推",
-          "user": "chachabo",
-          "content": "a08是空軍大魔王嗎"
-        },
-        {
-          "type": "推",
-          "user": "snow12031",
-          "content": "一堆主動都清倉記憶體了 還不跑嗎"
-        },
-        {
-          "type": "推",
-          "user": "ghgn",
-          "content": "消費級的根本沒人買"
-        },
-        {
-          "type": "推",
-          "user": "q1mail",
-          "content": "應該沒有人還在當記憶卡蛙吧"
-        }
-      ],
-      "content": "記憶體價格雪崩？DDR5單月暴跌16％ DRAM賣壓爆發、NAND也在尋底\n\nhttps://www.ctee.com.tw/news/20261226700314-430502\n\n2026.12.26  11:28  工商時報  陳傑鳴\n\n記憶體市場年底行情出現變化，DRAM現貨價格近期明顯走弱，DDR5部分規格自12月初以來\n跌幅已達16%，反映年底庫存清理壓力升高，加上買方預期價格還有下跌空間，採購態度\n轉趨保守。另一方面，NAND Flash雖在經歷恐慌性拋售後出現初步止跌訊號，但報價仍持\n續下滑，買賣雙方價格認知分歧，成交量尚未回溫。\n\n根據TrendForce最新記憶體現貨價格趨勢報告，12月下旬部分DRAM供應商面臨年底結算及\n庫存去化壓力，開始調降報價，但買方普遍認為價格仍有下修空間，因此不急著進場，形\n成賣方積極讓價、買方持續觀望的局面，DDR4與DDR5現貨價格同步承壓。\n\n其中，DDR5 2Gx8顆粒從12月初至22日累計下跌16%；DDR4主流規格也同步走弱，以DDR4\n1Gx8 3200MT/s為例，平均現貨價格從12月16日的39.80美元，降至12月22日的38.56美元\n，單週跌幅3.12%。TrendForce指出，即使賣方提供較大幅度的價格折讓，買方採購意願\n仍然有限，市場實際成交量偏低，顯示DRAM現貨市場下行壓力持續升高。\n\n相較之下，NAND Flash市場則出現初步尋底跡象，經歷一波恐慌性拋售後，部分賣方認為\n價格已接近可接受水準，進一步降價也難以刺激訂單，因此不再積極讓價。不過，買方出\n價仍低於賣方可接受範圍，加上模組廠庫存去化進度不明、資金壓力持續，市場交易仍然\n冷清。\n\n以512Gb TLC NAND晶圓為例，價格已從先前約22美元的高點跌至9美元左右，本週平均報\n價為9.236美元，單週仍下跌1.48%。整體而言，記憶體現貨市場呈現DRAM跌勢擴大、NAND\n初步尋底的分歧走勢，後續仍須觀察庫存去化、終端需求及供應商報價策略，才能確認價\n格是否真正落底。\n\n心得/評論：\n\n消費性電子買氣差 囤貨的都開始脫手了\n現貨價格開始走跌 但是另一方面3大記憶體商都說產能完售\n\n大家覺得要信哪一個\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 123.194.190.85 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798277277.A.D8F.html"
-    },
-    {
-      "board": "Stock",
-      "title": "[新聞]NVIDIA 宣告成為前沿 AI 模型公司 黃仁勳",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798298678.A.65C.html",
-      "author": "jchuanghome",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 100,
-          "comment_count": 417,
-          "push_n": 154,
-          "boo_n": 10
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 100,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "opticalman",
-          "content": "看好老黃集結華裔籍的力量搞模型"
-        },
-        {
-          "type": "推",
-          "user": "Brioni",
-          "content": "這才是對的，正面迎戰捅破人家錢袋子"
-        },
-        {
-          "type": "推",
-          "user": "opticalman",
-          "content": "ANT超怕中國模型封鎖中國，老黃現在要集結華裔反殺"
-        },
-        {
-          "type": "推",
-          "user": "roexy0423",
-          "content": "到底對NV有什麼仇恨啊 笑死 在他身上輸很多？"
-        },
-        {
-          "type": "推",
-          "user": "mystage",
-          "content": "再次強調，模型沒有護城河。"
-        },
-        {
-          "type": "推",
-          "user": "peter080808",
-          "content": "OpenAI直接下來自研IC AI真的太強了 不訓練自己的IC"
-        },
-        {
-          "type": "推",
-          "user": "PA5566",
-          "content": "幹死Ant"
-        },
-        {
-          "type": "推",
-          "user": "AndyMAX",
-          "content": "五條開放模型 會贏喔"
-        },
-        {
-          "type": "推",
-          "user": "quartics",
-          "content": "NVDA沒救了,竟然想自己做LLM,是要跟其他公司一起死?"
-        },
-        {
-          "type": "推",
-          "user": "peter080808",
-          "content": "OpenAI光靠與博通合作就能搞出這麼強的IC編程把CUDA"
-        },
-        {
-          "type": "推",
-          "user": "chou3321",
-          "content": "會贏喔"
-        },
-        {
-          "type": "推",
-          "user": "mystage",
-          "content": "大語言模型沒必要在最前沿啊，跟開源陣營一樣維持在"
-        },
-        {
-          "type": "推",
-          "user": "peter080808",
-          "content": "不搞不行啊 OpenAI都下來自研IC了 他們韌體還比現在"
-        },
-        {
-          "type": "推",
-          "user": "opticalman",
-          "content": "老黃整天都在動腦沒人知道他看到什麼，下這一步棋為"
-        },
-        {
-          "type": "推",
-          "user": "NankanAvenge",
-          "content": "現在感覺很尷尬 已經不能爽蒸餾前沿模型了 這要追"
-        },
-        {
-          "type": "推",
-          "user": "Brioni",
-          "content": "而且只租不賣也等於踩進亞麻、谷歌、微軟的市場，競"
-        },
-        {
-          "type": "推",
-          "user": "quartics",
-          "content": "當OpenAI,ANT,GOOGLE的推論都不再用NVDA轉向自研與"
-        },
-        {
-          "type": "推",
-          "user": "silver5566",
-          "content": "看起來，輝達確實不妙"
-        },
-        {
-          "type": "推",
-          "user": "LipaCat5566",
-          "content": "這樣直接跟合作方變競爭關係 誰要買糙灰搭"
-        },
-        {
-          "type": "推",
-          "user": "yuinghoooo",
-          "content": "因為人家現在可以自己設計晶片，只要那些資料中心合"
-        }
-      ],
-      "content": "原文標題： 請勿刪減或自創標題，違者4-1處分，此行請刪除\n\nNVIDIA 宣告成為前沿 AI 模型公司 黃仁勳：五大家族僅語言未登頂\n原文連結： 網址超過一行，請用縮網址，連結不能點擊者板規 1-2-2 處分。\nhttps://techapple.com/archives/68709\n發布時間： 請勿張貼超過3天新聞\n25 12 月, 2026\n\n記者署名：\nEight (TechApple 編輯長)\n原文內容：\nNVIDIA 行政總裁黃仁勳在 12 月 22 日播出的 No Priors 訪談中表明，NVIDIA 將會成\n為一家前沿 AI 模型公司（frontier AI model company）。他表示集團在物理 AI、機械\n人、生物科技等領域已經自訂前沿，唯一例外是語言模型，今後將聯同 Perplexity、\nMistral、Cognition 等夥伴，以 Nemotron 4 填補這個缺口。這是黃仁勳 11 月恢復行\n政總裁職務後首批長篇訪談之一，同一訪談亦交代晶片出租策略與合規架構重整。\n\n重點一覽\n黃仁勳 12 月 22 日在 No Priors 訪談表示，NVIDIA 將成為前沿 AI 模型公司，語言模\n型是目前唯一未登頂的領域\nNVIDIA 五大開放模型家族：Nemotron（語言）、Cosmos（物理 AI）、GR00T（人形機械\n人）、Alpamayo（駕駛）、BioNeMo（生物）\nNemotron 4 採聯盟模式，由 Perplexity、Mistral、Cognition 等夥伴後訓練成專用模\n型，首個型號 Super 預計 2027 年初推出\n黃仁勳同時交代晶片出租策略，並將設立直接向董事會匯報的合規主管\n訪談背景：恢復職務後的重點登場\n這場訪談於 12 月 22 日在 No Priors 播出，由投資人 Gavin Baker 參與對談，屬於黃\n仁勳 11 月恢復行政總裁職務以來首批長篇訪談之一。據 CellCog 報道，主持人在社交\n平台發出的訪談帖文一日內已錄得超過 540,000 次瀏覽，討論熱度相當高。\n\n五大模型家族：語言是唯一缺口\n黃仁勳在訪談中列出 NVIDIA 的五條開放模型產品線：語言用的 Nemotron、物理 AI 用\n的 Cosmos、人形機械人用的 GR00T、駕駛用的 Alpamayo，以及生物科技用的 BioNeMo。\n他形容：「We’re frontier not just in language, we’re frontier in physical\nAI, robotics technology, biology, transportation」，並指除了語言之外，所有其他\n範疇的前沿都由 NVIDIA 定義，如今要把語言也推到前沿（意譯）。\n\n這番講法等於公開承認 NVIDIA 在語言模型戰場並非領頭。據 Sulat 報道引述評測機構\nArtificial Analysis 數據，NVIDIA 自家語言模型在現行智能指數最高只得 13 分，榜\n首五個模型分數由 59 至 65 分不等，差距明顯。\n\nNemotron 4 聯盟模式：核心由 NVIDIA 建，夥伴後訓練\n語言模型的追落後方案並非 NVIDIA 獨力開發通用模型。黃仁勳表示，NVIDIA 會建立基\n礎核心模型，交由夥伴微調及強化學習：「We build a fundamental core. They fine\ntune it and they reinforcement learn it into extrao"
-    },
-    {
-      "board": "Stock",
-      "title": "[新聞] 中國準備反擊川普晶片管制？專家揭北京恐",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798258846.A.21C.html",
-      "author": "PeaceFul0804",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 82,
-          "comment_count": 290,
-          "push_n": 106,
-          "boo_n": 24
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 82,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "Kobe5210",
-          "content": "東升西降"
-        },
-        {
-          "type": "推",
-          "user": "DustToDust",
-          "content": "廢話 你當阿共仔吃素的逆"
-        },
-        {
-          "type": "推",
-          "user": "cloud7515",
-          "content": "精鍊技術美國也可以自己研究啊 划不划算的問題而已"
-        },
-        {
-          "type": "推",
-          "user": "jokem",
-          "content": "Taiwan can help"
-        },
-        {
-          "type": "推",
-          "user": "jht",
-          "content": "磷化銦概念股點名囉"
-        },
-        {
-          "type": "推",
-          "user": "fred7698",
-          "content": "沒差吧 又不是沒有"
-        },
-        {
-          "type": "推",
-          "user": "tmdl",
-          "content": "崩啊 大爆崩吧"
-        },
-        {
-          "type": "推",
-          "user": "siki588",
-          "content": "銦經被卡死"
-        },
-        {
-          "type": "推",
-          "user": "homenet9",
-          "content": "照中吹邏輯 稀土戰是給西方追上中國的機會"
-        },
-        {
-          "type": "推",
-          "user": "simeunjin",
-          "content": "聯亞全新"
-        },
-        {
-          "type": "推",
-          "user": "randystock",
-          "content": "殺敵1000自損800，最後中國還是會輸"
-        },
-        {
-          "type": "推",
-          "user": "wisebani",
-          "content": "稀土美國是一定有的，只是要假裝沒有，先用光你們的"
-        },
-        {
-          "type": "推",
-          "user": "hypoge",
-          "content": "有用嗎 台股還是要上50000"
-        },
-        {
-          "type": "推",
-          "user": "wellzx",
-          "content": "中國就直接對幹美國吧，看看美國是否會轉彎"
-        },
-        {
-          "type": "推",
-          "user": "ezoboy",
-          "content": "中國不用選舉，美國要選舉"
-        },
-        {
-          "type": "推",
-          "user": "Brioni",
-          "content": "每次都稀土，每次都有效，美國在幹嘛啊"
-        },
-        {
-          "type": "推",
-          "user": "oneheat",
-          "content": "除非完全斷供，如果加大審查AXT才是影響大的，住友/"
-        },
-        {
-          "type": "推",
-          "user": "takuya1",
-          "content": "穩懋..聯亞..慘了，龍哥救我聯亞2500"
-        },
-        {
-          "type": "推",
-          "user": "keyneslan",
-          "content": "沒事 台灣什麼都有"
-        },
-        {
-          "type": "推",
-          "user": "swallow753",
-          "content": "稀土汙染嚴重 除了中國其他國家都不太願意弄"
-        }
-      ],
-      "content": "原文標題： 中國準備反擊川普晶片管制？專家揭北京恐斷供「AI命脈」原料：供應鏈緊\n張了\n\n原文連結： https://www.storm.mg/article/11194548\n發布時間： 2026/12/25 23:44\n\n記者署名：張大任\n\n原文內容：美國國會通過被稱為「史上最嚴格」的新版晶片出口管制法案，美國總統川普\n也證實他將簽署，進一步限制中國取得先進晶片技術。不過財經作家葉育碩指出，美國才\n剛通過晶片管制法案，「中國的反擊可能就要來了」，且這次瞄準的，可能是AI供應鏈重\n要命脈。\n\n葉育碩在臉書發文表示，中國商務部先前已經放話，表示將採取反制措施，但中國會從哪\n裡下手？外資券商Rosenblatt最近就點名，磷化銦（InP）可能成為中國下一波反制的籌\n碼，甚至不排除放慢出口許可審批，「這個消息一出，光通訊供應鏈又開始緊張了。」\n\n磷化銦是什麼？AI資料中心關鍵原料\n\n葉育碩指出，到底磷化銦是什麼東西，為什麼會讓AI族群這麼敏感？簡單來說，現在AI資\n料中心需要大量高速傳輸，從800G、1.6T光通訊模組到未來的矽光子、CPO，都需要用到\n相關光電元件，而磷化銦就是其中非常重要的基板材料。\n\n葉育碩直言，問題在於，全球金屬銦的供應高度集中在中國，中國也掌握相當重要的原料\n精煉產能。雖然InP基板並不是只有中國能做，日本住友電工、JX金屬都是重要供應商，\n但全球產能本來就高度集中，一旦中國限制出口，其他供應商短時間也不一定補得上。\n\n葉育碩提到，而且這件事其實不是第一次發生，早在2025年，中國就已經將磷化銦納入出\n口管制清單，當時就曾經造成供應鏈緊張，基板價格大幅上漲。所以這次市場擔心的，其\n實不是中國突然宣布全面禁運，而是原本就存在的出口審批制度，可能再度被拿來當成談\n判籌碼。\n\n心得/評論：\n\n很好奇，美國對各種關鍵材料的出口有在防範嗎\n\n幾個月前的美中貿易戰中國只要把稀土禁了，美國就會開始跳腳。那像現在這次晶片法案\n中國那邊也傳出會開始斷供其他材料，不單只是稀土而已\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 36.231.210.47 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798258846.A.21C.html"
-    },
-    {
-      "board": "Stock",
-      "title": "Re: [新聞]NVIDIA 宣告成為前沿 AI 模型公司 黃仁勳",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798337972.A.3D1.html",
-      "author": "LDPC",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 81,
-          "comment_count": 214,
-          "push_n": 81,
-          "boo_n": 1
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 81,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "JIWP",
-          "content": "聽起來人類學就是純畜生"
-        },
-        {
-          "type": "推",
-          "user": "roseritter",
-          "content": "推，捲毛這個垃圾還裝先知"
-        },
-        {
-          "type": "推",
-          "user": "kcy05785",
-          "content": "光台灣就有不少豬屎屋是用Qwen去架構內部AI"
-        },
-        {
-          "type": "推",
-          "user": "ohlong",
-          "content": "終端應用面的產品還好 前端研發的公司 未來繼續用閉"
-        },
-        {
-          "type": "推",
-          "user": "AndyMAX",
-          "content": "所以一開始就說企業更不能用這些閉源模型"
-        },
-        {
-          "type": "推",
-          "user": "JIWP",
-          "content": "我們公司也是自己買卡架開源模型來用"
-        },
-        {
-          "type": "推",
-          "user": "HiuAnOP",
-          "content": "這個事情大家不是知道很久了嗎？"
-        },
-        {
-          "type": "推",
-          "user": "kcy05785",
-          "content": "你去翻上一篇，一堆人沒認知"
-        },
-        {
-          "type": "推",
-          "user": "kcy05785",
-          "content": "老黃跳下來做這個開源，八成在補Qwen的生態位"
-        },
-        {
-          "type": "推",
-          "user": "Brioni",
-          "content": "是的，連同資安廠商、生技公司、國防企業都開始防AN"
-        },
-        {
-          "type": "推",
-          "user": "HiuAnOP",
-          "content": "原來是qwen挨刀了！難怪老黃要自己下來做XD"
-        },
-        {
-          "type": "推",
-          "user": "bunjie",
-          "content": "LPDC大 那你覺得閉源地端模型有搞頭嗎？也就是說這"
-        },
-        {
-          "type": "推",
-          "user": "AndyMAX",
-          "content": "Meta剛推出muse glimmer 也不用qwen了吧 開源大將m"
-        },
-        {
-          "type": "推",
-          "user": "kcy05785",
-          "content": "在開源這塊，所有公司，包括傳統產業，都是老黃的"
-        },
-        {
-          "type": "推",
-          "user": "HiuAnOP",
-          "content": "說白了就是螞蟻太貪 做Ai不是幫助你 而是取代你"
-        },
-        {
-          "type": "推",
-          "user": "poeoe",
-          "content": "開源模型才是各大企業最重要的核心"
-        },
-        {
-          "type": "推",
-          "user": "kitune",
-          "content": "猶太人不意外"
-        },
-        {
-          "type": "推",
-          "user": "JIWP",
-          "content": "好想看螞蟻把自己搞爆"
-        },
-        {
-          "type": "推",
-          "user": "kcy05785",
-          "content": "還什麼自己設計ASCI，老黃搞模型是因為硬體被威脅"
-        },
-        {
-          "type": "推",
-          "user": "mashu520",
-          "content": "推"
-        }
-      ],
-      "content": "扣掉御三家 現在所有做AI模型產品大概順序是這樣\n    I        II         III\nPre-train->Mid-train->Post-train\n\nPretrain->Mid-train 決定一個模型天花板上界\nPost-train 利用自己該領域獨特數據 打造該領域優秀模型 特製化\n\n在今年老黃出事前 所有人除了御三家外 都是拿中國開源模型 跳過I/II 或者自作部分II\n專攻做III 然後做自己模型 比方說早期Cursor 就是拿Kimi 蓋自己的模型產品\n\n這件事情就是動了人類學蛋糕 因為你只要把你自家企業數據拿去他們API call跑一遍\n他們大機會就可以切入你正在專攻的領域 早期Cursor/Figma都是這樣 直接被複製產品\n模型\n\n所以Palantir (也是搞垂直企業AI) 他就直接幹髒話\nhttps://www.youtube.com/watch?v=Fnra3rcY5j8\n\n環到這個事情主軸 做post-train其實相對門檻不是這樣高\n只要你有一個好的開源基礎模型 (有高品質pre-train和mid-train ) 一個人就可以用得\n\n以我為例 給我約x64 B200 GPU和特定領域資料 我可以把任何30B基礎模型轉成商業化模型\n透過pos-trian 然後透過vllm/sglang上線服務\n\n其他例子有wispr flow 大概就不到10人團隊 就只是簡單幹了 post-trian qwen-omini\n現在一年營收800萬美元\n\n但美國開始在限制中國模型使用 這大量影響用開源模型蓋企業產品陣營\n有一說是這些限制都是人類學在背後做國會lobbying\n畢竟除了御三家 能自己搞pretrain 寥寥可數\n尤其蓋一個foundation model 在第一階段pre-train(PT) 那要調用的GPU非常可觀\n當初狗家GDM為了在PT上花功夫  今年五月 把post-train全部叫去放假 要求把卡給他們用\n\n因此沒有任何小團隊能自己搞pretrain 那是個壟斷性的產業\n所以一但基礎模型被斷供(現大多來自中國) 那開源就差不多結束了\n\n所以很合理老黃得跳下來做 但我印象Nemo團隊很小\n起因老黃在Nvdia 人數上做了一個硬限制 Research Org我印象中是不能超過公司總人數5%\n之類 遠低於GDM/TBD這類實驗室 所以老黃現在很明顯 就是擴增 要自己提供基礎模型\n這樣所有垂直AI 企業玩家(包含pltr) 才能下場跟人類學對幹\n\n畢竟Figma/Cursor/Harvey 都是吃過虧的\n\n任何一家頂級企業 只要用過這些前沿API 你大機會就是放手讓這領域給他們吃抹乾淨\n這也是為啥PLTR  卡普直言，現在全美大企業客戶氣瘋了（livid）\n閉源巨頭瘋狂打折賣便宜 Token，根本不是為了幫你做大業務，\n而是為了低價套取你的私有資料和核心賺錢秘訣（Alpha）去餵肥它的模型。\n等模型餵飽了，隔壁競爭對手轉頭就白嫖了你的全套看家打法，\n最冤的是：你還是自己掏錢買單把底牌送出去的\n\n企業數據 是最重要的一哩 開源數據圈現在跟這些企業AI是站在同一隊\n吃瓜時順者這個脈絡去看就行了\n\n※ 引述《zzahoward (Cheshire Cat)》之銘言：\n: 訓練跟推理是兩回事\n: 老黃的開源目標是: 企業自己訓練AI去做自己想做的事情\n: 在專精的領域中，企業端有高度動力去建立自己的AI模型而非使用閉源LLM\n: 最基礎的根源就是安全性問題\n\n※ 引述《zzahoward (Cheshire "
-    },
-    {
-      "board": "Stock",
-      "title": "[新聞] 伊朗揚言摧毀美國AI資料中心！航母、能源",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798276915.A.5E0.html",
-      "author": "a0808996",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 75,
-          "comment_count": 142,
-          "push_n": 89,
-          "boo_n": 14
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 75,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "wicer",
-          "content": "讚 打壞了又有需求了"
-        },
-        {
-          "type": "推",
-          "user": "amig0123",
-          "content": "太好了 趕快打掉 重建需求更大"
-        },
-        {
-          "type": "推",
-          "user": "apple123773",
-          "content": "台股大漲"
-        },
-        {
-          "type": "推",
-          "user": "hsuanYue",
-          "content": "利多？利空？"
-        },
-        {
-          "type": "推",
-          "user": "Kewseq",
-          "content": "空軍 高光時刻！"
-        },
-        {
-          "type": "推",
-          "user": "WusoAiwen",
-          "content": "下個月升息升定了，還敢聽哲哲做多？"
-        },
-        {
-          "type": "推",
-          "user": "house911",
-          "content": "蛤 ???"
-        },
-        {
-          "type": "推",
-          "user": "apolloapollo",
-          "content": "AI利多 打掉 又要重建 無限循環"
-        },
-        {
-          "type": "推",
-          "user": "rs2016",
-          "content": "重返五萬 看這次了！"
-        },
-        {
-          "type": "推",
-          "user": "snowmag",
-          "content": "快打 有能力早打了"
-        },
-        {
-          "type": "推",
-          "user": "hcwang1126",
-          "content": "下週一崩幾點？"
-        },
-        {
-          "type": "推",
-          "user": "ibanes",
-          "content": "攻打古巴、伊朗又叫囂、普丁挑釁北約，全球大亂鬥!!"
-        },
-        {
-          "type": "推",
-          "user": "schula",
-          "content": "啊啊啊亂成一鍋粥"
-        },
-        {
-          "type": "推",
-          "user": "Gsanz",
-          "content": "https://i.mopix.cc/g4fOtX.jpg"
-        },
-        {
-          "type": "推",
-          "user": "DustToDust",
-          "content": "會打就不會預告了 我信你個鬼"
-        },
-        {
-          "type": "推",
-          "user": "ACDC69",
-          "content": "/揚言。 的文章發現    翻譯：放羊的皮屁話"
-        },
-        {
-          "type": "推",
-          "user": "manlike",
-          "content": "等明年民主黨上台終結伊朗戰爭zzz"
-        },
-        {
-          "type": "推",
-          "user": "madaofreak",
-          "content": "攻擊預告，君子國伊朗"
-        },
-        {
-          "type": "推",
-          "user": "jin49518124",
-          "content": "太好了，快打掉"
-        },
-        {
-          "type": "推",
-          "user": "jht",
-          "content": "油價要噴了嗎？ 6505熱身中"
-        }
-      ],
-      "content": "伊朗揚言摧毀美國AI資料中心！航母、能源設施全列目標 油價再拉警報\n\nhttps://www.ctee.com.tw/news/20261226700213-430701\n\n2026.12.26  09:18  工商時報  陳傑鳴\n\n美伊緊張情勢再度升溫，伊朗革命衛隊（IRGC）不只將矛頭指向美國軍事力量，更把戰火\n威脅延伸至人工智慧（AI）資料中心與能源設施。伊朗官員警告，若美國再度對伊朗發動\n攻擊，數千億美元的美國AI投資恐遭報復，甚至揚言讓中東每日數千萬桶石油供應中斷，\n這番言論讓市場重新關注荷姆茲海峽與波斯灣能源運輸風險，油價也可能隨衝突升級而再\n度面臨上行壓力。\n\n根據《半島電視台》及土耳其《Türkiye Today》報導，伊朗革命衛隊發言人莫赫比（\nHossein Mohebbi）近日在德黑蘭記者會上表示，若美國再次對伊朗採取軍事行動，美國\n在中東地區投入的AI基礎設施與相關投資將面臨嚴重風險，並將美國航母等軍事力量列為\n可能報復的對象。他更宣稱，一旦空襲重啟，波斯灣地區每日約2,500萬桶石油及20億立\n方公尺天然氣產量可能受到衝擊，中東油氣生產甚至可能停擺數年。\n\n目前AI資料中心已成為這場地緣政治衝突的新焦點，近年美國科技巨頭積極與阿拉伯聯合\n大公國、沙烏地阿拉伯等國合作，投入大型資料中心、雲端運算及AI算力建設。其中，阿\n布達比的Stargate UAE計畫由當地企業G42主導，並與OpenAI、輝達等業者合作，規劃打\n造大型AI運算基地；微軟、亞馬遜也持續擴大在中東的雲端與AI布局。這些設施不只是科\n技投資，更牽涉電力、網路、冷卻系統及跨國資料服務，一旦遭遇軍事威脅，衝擊恐從單\n一企業擴散至整個區域的數位基礎建設。\n\n而且，相關風險並非完全停留在口頭威脅，此前中東衝突期間，亞馬遜雲端服務（AWS）\n位於阿聯及巴林的設施就曾受到攻擊波及，AWS後續表示，部分雲端資源與資料已無法恢\n復，凸顯資料中心在戰爭環境下可能面臨的營運中斷與資產損失。對高度仰賴算力的AI產\n業而言，資料中心若無法正常運作，影響不只在設備損毀，也可能波及企業客戶服務、資\n料備援及後續投資信心。\n\n能源市場則是另一個更直接的風險來源，伊朗此次特別點名石油與天然氣供應，原因在於\n波斯灣是全球重要能源產區，荷姆茲海峽更是國際原油運輸的關鍵通道，若衝突擴大，油\n輪航行、出口設施及區域生產都可能受到干擾，市場便可能提前反映供應風險，推升原油\n價格與運輸成本。\n\n從近期行情來看，路透報導，美國總統川普表示沒有立即對伊朗採取軍事行動的計畫後，\n國際油價曾在單日下跌逾3%，布蘭特原油收在每桶90.65美元，美國西德州原油則收在\n81.29美元，反映市場對短期戰事風險仍相當敏感。如今伊朗再度放話，若美伊對峙升高\n，油價可能重新面臨波動。\n\n心得/評論：\n\n中東資料中心 將是伊朗下一個打擊目標了\n\n石油王的資料中心是不是都要先停工了\n\n不然一顆飛彈過去 就化為烏有了\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 123.194.190.85 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798276915.A.5E0.html"
-    },
-    {
-      "board": "Stock",
-      "title": "[新聞] 國際大毒梟滲透輝達！高層疑收賄給晶片",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798339089.A.51A.html",
-      "author": "omanorboyo",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 74,
-          "comment_count": 194,
-          "push_n": 92,
-          "boo_n": 19
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 74,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "smithjr",
-          "content": "晶片比毒品還好轉 CIA跟FBI也查一下好了"
-        },
-        {
-          "type": "推",
-          "user": "A80211ab",
-          "content": "10萬鎂就能收買喔"
-        },
-        {
-          "type": "推",
-          "user": "ispy03532003",
-          "content": "怒火邊界跟BAD BOYS可以再拍一集了"
-        },
-        {
-          "type": "推",
-          "user": "popdoggy",
-          "content": "十萬美元？？你們現在超新聞前連想都不想一秒？"
-        },
-        {
-          "type": "推",
-          "user": "ChikanDesu",
-          "content": "笑死 之前推文好像有看到有人開玩笑接下來是輝達販"
-        },
-        {
-          "type": "推",
-          "user": "ohlong",
-          "content": "小三大概用完了 現在換毒梟"
-        },
-        {
-          "type": "推",
-          "user": "LipaCat5566",
-          "content": "老黃不知道嗎"
-        },
-        {
-          "type": "推",
-          "user": "porsche993",
-          "content": "早說過利潤比毒品高，刑責比毒品低，誰不賣？"
-        },
-        {
-          "type": "推",
-          "user": "FK6819",
-          "content": "走私毒品不如晶片好賺的意思"
-        },
-        {
-          "type": "推",
-          "user": "Gamblers5566",
-          "content": "不確定有沒有拿到晶片？  那不就是搞笑嗎？"
-        },
-        {
-          "type": "推",
-          "user": "peter080808",
-          "content": "很正常 走私晶片現在比毒品還賺錢 被抓到也只是走私"
-        },
-        {
-          "type": "推",
-          "user": "PA5566",
-          "content": "10萬美是三小 笑死 編點會的好嗎"
-        },
-        {
-          "type": "推",
-          "user": "Lukewear",
-          "content": "XDDDDDDDDDDDDD"
-        },
-        {
-          "type": "推",
-          "user": "MoneyDay5566",
-          "content": "超級鬼故事"
-        },
-        {
-          "type": "推",
-          "user": "jokem",
-          "content": "老黃看樣子又要下台了"
-        },
-        {
-          "type": "推",
-          "user": "kalapon",
-          "content": "GTA應該加入去電子公司搶晶片這個橋段"
-        },
-        {
-          "type": "推",
-          "user": "Careerist",
-          "content": "=============老黃前後院都著火好慘就是要整死輝達"
-        },
-        {
-          "type": "推",
-          "user": "ZenEmpty",
-          "content": "酸英國報導的蠢貨要不要看一眼是哪家媒體？眼睛瞎了"
-        },
-        {
-          "type": "推",
-          "user": "ZenEmpty",
-          "content": "這人是愛爾蘭出身=監控目標，就算是圈外人也很難看"
-        },
-        {
-          "type": "推",
-          "user": "Gamblers5566",
-          "content": "目前不確定該集團是否藉此拿到高階晶片  結案！"
-        }
-      ],
-      "content": "原文標題： 國際大毒梟滲透輝達！高層疑收賄給晶片 外媒爆最新內幕\n原文連結：\nhttps://www.chinatimes.com/realtimenews/20261227000974-260410?chdtv\n發布時間： 2026/12/27 09:09\n記者署名： 郭宜欣\n原文內容：\n英國《泰晤士報》再爆輝達供應鏈醜聞，跨國犯罪集團基納漢（Kinahan Cartel）涉嫌賄\n賂輝達高階員工，目前不確定該集團是否藉此拿到高階晶片，吹哨者已向輝達檢舉並展開\n內部調查。該犯罪集團主要的活動地區在中東，領導者克里斯蒂（Christy Kinahan）家\n族被視為跨國大毒梟，遭到全球通緝。\n\n輝達員工遭犯罪集團鎖定\n\n報導提到，該集團透過中間人支付10萬美元現金、難以追蹤的現金與加密貨幣轉帳、專車\n與全額招待旅遊賄賂一名輝達高階員工以換取晶片出貨，並有訊息通聯紀錄與照片為證據\n。目前尚不清楚該集團是否真的拿到晶片以及外流的晶片型號，也不確定其用途。\n\n可以確定的是輝達中東供應鏈似乎已遭到滲透，相關說法已呈報給執行副總裁兼法務長泰\n特（Tim Teter）以及負責調查晶片銷售的前聯邦檢察官金俊鉉（Joon Kim）等人。輝達\n回應，嚴肅面對任何有關不當行為的指控，但拒絕評論個案。\n\n背後恐涉龐大黑市供應鏈\n\n該犯罪集團主要活動基地在中東，2022年起遭美國制裁，長期涉及販毒、軍火與洗錢，被\n指與伊朗及真主黨、俄羅斯、中國大陸存在利益關係或走私網路。\n\n領導人克里斯蒂（Christy Kinahan）是一名國際公認的頂級大毒梟，從愛爾蘭發跡後擴\n張為歐洲最大的古柯鹼與海洛因走私網之一，長期從南美洲大量走私毒品進入歐洲與英國\n市場，犯罪帝國資產估計超過10億美元。\n\n美國國務院對克里斯蒂（Christy Kinahan）本人及兩名兒子各懸賞高達500萬美元，並聯\n合愛爾蘭、英國與歐洲多國警方進行全面通緝與金融制裁。\n\n長子丹尼爾（Daniel Kinahan）已於8月在杜拜落網並引渡回愛爾蘭受審。阿聯酋當局隨\n後也取消克里斯蒂（Christy Kinahan）的居留簽證並下令驅逐出境，使其處於全球通緝\n的逃亡狀態。\n\n心得/評論：\n\n走私轉手還是太好賺了 連毒梟都參一腳\n明年戰神華倫除了拿紐時又多了一個素材\n政治盤還是會再盤一段時間 時不時冒新料\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 118.161.66.80 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798339089.A.51A.html"
-    },
-    {
-      "board": "Stock",
-      "title": "Re: [心得] 正二動態槓桿檢查表",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798343245.A.584.html",
-      "author": "onekoni",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 69,
-          "comment_count": 114,
-          "push_n": 65,
-          "boo_n": 2
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 69,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "okderla",
-          "content": "保重身體"
-        },
-        {
-          "type": "推",
-          "user": "rebel",
-          "content": "保重身體"
-        },
-        {
-          "type": "推",
-          "user": "HiuAnOP",
-          "content": "保重"
-        },
-        {
-          "type": "推",
-          "user": "practice24",
-          "content": "永遠忠誠"
-        },
-        {
-          "type": "推",
-          "user": "wotow",
-          "content": "正5忠誠"
-        },
-        {
-          "type": "推",
-          "user": "wu322016",
-          "content": "身心平安最重要 祝健健康康"
+          "user": "Homeparty",
+          "content": "實話"
         },
         {
           "type": "推",
           "user": "Muilie",
-          "content": "忠誠！"
+          "content": "原來是獸控"
         },
         {
           "type": "推",
-          "user": "sora333000",
-          "content": "保重身體！"
+          "user": "flash789",
+          "content": "真的 給雙腳不如裝輪子使用"
         },
         {
           "type": "推",
-          "user": "hcwang1126",
-          "content": "身心平安最重要 保重"
+          "user": "Yidra",
+          "content": "人型機器人要取代的是人.. 不是設備.."
         },
         {
           "type": "推",
-          "user": "repast",
-          "content": "祝一貓大康復順利"
+          "user": "zzTwo",
+          "content": "機器人以後是來管機器手臂的 人就丟掉"
         },
         {
           "type": "推",
-          "user": "gkkcast",
-          "content": "歡迎歸來"
+          "user": "takeda3234",
+          "content": "兩隻手+四個輪子 再給個主攝影機就夠了"
         },
         {
           "type": "推",
-          "user": "abc0922001",
-          "content": "忠誠"
+          "user": "thetide0512",
+          "content": "還停留在機器人跳舞真的是資訊更新太慢"
         },
         {
           "type": "推",
-          "user": "sixkeeper",
-          "content": "推推，天氣冷保重"
+          "user": "tinoooii",
+          "content": "剛開始吧，幾年後可能就不是了"
         },
         {
           "type": "推",
-          "user": "tttt0204",
-          "content": "戾氣不要那麼重嘛，保重身體"
+          "user": "a10141013",
+          "content": "在工廠裏面本來就不如機器手臂 人形只是噱頭"
         },
         {
           "type": "推",
-          "user": "youtoo",
-          "content": "身體健康最重要，有命才能一起賺錢"
+          "user": "lolic",
+          "content": "事實就是鋼球比鋼彈實用"
         },
         {
           "type": "推",
-          "user": "asdc1112000",
-          "content": "保重"
+          "user": "popo123456",
+          "content": "機器人手指根本無法取代人類的靈巧手指"
         },
         {
           "type": "推",
-          "user": "a2080259",
-          "content": "健康第一"
+          "user": "kilo7",
+          "content": "小日子公司的公文還在印紙本層層蓋章跑流程..."
         },
         {
           "type": "推",
-          "user": "CHOOJC",
-          "content": "謝謝貓大，祝平安順利"
+          "user": "d8917936",
+          "content": "性愛機器人先出來"
         },
         {
           "type": "推",
-          "user": "EddieWuRJJ",
-          "content": "保重"
+          "user": "onekoni",
+          "content": "腳是最沒用的東西 工廠內地面可以控制平滑度 輪子就"
         },
         {
           "type": "推",
-          "user": "eknbz",
-          "content": "大師兄回來了"
+          "user": "ohlong",
+          "content": "當你設備要按照產品調整的時候 人形就是彈性會比專"
+        },
+        {
+          "type": "推",
+          "user": "ronga",
+          "content": "就跟腳只是裝飾一樣。後空翻很炫砲但沒啥實質意義"
+        },
+        {
+          "type": "推",
+          "user": "onekoni",
+          "content": "手指手臂+輪子就好 眼睛接在產線上也不用頭"
+        },
+        {
+          "type": "推",
+          "user": "piece1",
+          "content": "看護那個力道能抓好嗎？別幻想了...先把工廠粗重的"
         }
       ],
-      "content": "大病一場撿回一條命，恢復更新。\n\n這段時間有三個變化：\n\n台央升息，市場資金變貴，TAIBOB1M變1.72%。\n\n00685L管理費低到髮指，低還能再低，0.48%。\n\n波動率持續加劇，23.5%。\n\nhttps://i.mopix.cc/cXjHCr.jpg\n\n在此條件下計算新的凱利區間：\n\nhttps://i.mopix.cc/zsaqJE.jpg\n\n取整：\n\nhttps://i.mopix.cc/a9iWVK.jpg\n\n槓桿率1.4-2.7\n\n動態槓桿調整如下：\n\n第四季結算隔了過年，要到三月，直接用eps2250的保守預估推算，並計入一月FED幾乎預\n定升息的一碼。\n\nhttps://i.mopix.cc/AWRNaa.jpg\n\n漲破47000則降槓到1.4。\n跌破29000且景氣落底則升槓到2.7。\n\n眼下位階在1.7-2之間，沒到決策的觸發條件，持倉不動，累積現金，舊倉位不動，等股\n市走出下階段走勢再動作。\n\n目前我的配置：\n\nhttps://i.mopix.cc/PQKVXY.jpg\n\n現金19% 110萬，台幣若升破31買短債。\n\n正二81%\n\nhttps://i.mopix.cc/bw7Rxs.jpg\n\n大致符合位階，故無需動作，漲漲跌跌槓桿會自己變化，等決策點觸發再動作。\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 101.10.95.77 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798343245.A.584.html\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 11:49:38\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 11:49:48\n其實是從2023年底開始一路槓桿的\n標的有時候換著搭配但資金一直都在市場裡\n一直待在正飄移市場\n調整合理的槓桿\n不要出局\n運氣遲早會到你手上\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 12:54:40\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 12:55:48\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 12:56:09\n企業獲利有撐 消息面消化完還是會回到成長\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 13:02:44\n\n6月底800萬降槓到710萬，90萬預留開銷。\n\n10月42000上下全資金滿倉正二。\n\n12月生病降槓的90萬預留+預留稅費20萬花不到了，回來資金池，本來生病就意料之外，\n資金沒花到也不是我預期的。\n\n110萬每一分錢都是投資組合高點調節出來的：\n\n20萬是2024上半調節220萬，原本預售屋用，如今生病沒心力搬家，退掉拿回成本，200萬\n鏢靶預留的醫藥費，剩20萬。\n\n90萬是2026上半裝潢預留，現在也用不到。都是股票報酬逢高調節來的。\n\n本來就會有意外支出/收入，10月當下我決策滿倉又無法預知12月會生病，你在不滿什麼\n。\n\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 13:23:59\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 13:24:21\n※ 編輯: onekoni (101.10.95.77 臺灣), 12/27/2026 13"
+      "content": "原文標題： 川崎重工社長：人形機器人難取代專用設備　量產效益有限\n原文連結： https://www.cna.com.tw/news/ait/202612280065.aspx\n發布時間： 2026/12/28 11:22（12/28 11:30 更新）\n\n記者署名：編譯：陳昱婷\n\n原文內容：人形機器人示意圖。（圖取自Pixabay圖庫）\nhttps://i.urusai.cc/nt0O8.jpg\n川崎重工業社長橋本康彥警告，中國那些會跳舞、後空翻的人形機器人，能否徹底改變製\n造業遭到過度炒作，且前景仍充滿變數。人形機器人可能淪為「樣樣通、樣樣鬆」的產品\n。\n\n英國「金融時報」（Financial Times）報導，橋本康彥認為，美國與中國企業競相讓人\n形機器人在工廠執行量產作業的競賽「幾乎毫無意義」，並對這項目前最熱門的AI投資領\n域背後的商業邏輯提出質疑。\n\n橋本康彥表示，人形機器人開發商認為通用型機器人在量產線上的表現能優於專用硬體，\n這想法是錯的。\n\n他說：「不知為何，一提到機器人，只要它們能跳舞、做出令人驚豔的動作，大家就理所\n當然地認為它們無所不能。但到目前為止，還沒有任何一個實際案例，證明人形機器人已\n能應用於量產作業。因此，我們選擇從真正能投入實際工作的機器人著手。」\n\n川崎重工業計劃運用58年來累積的機器人製造經驗，測試智慧型機器，並提升自家飛機、\n直升機及船舶工廠的生產效率，之後再將相關技術銷售給其他企業。\n\n受惠於國防支出增加，以及燃氣渦輪機和晶片製造機器人銷售暢旺，川崎重工業股價於2\n月創下歷史新高。公司預估，本會計年度營收將達2.6兆日圓（約新台幣5300億元），營\n業利益則為1850億日圓。\n\n然而，川崎重工業今年發行新股及可轉換公司債，籌資近2000億日圓，以支應機器人、國\n防及氫能領域的成長計畫，此後股價已下跌約兩成。\n\n為振興日本造船業，川崎重工業已研發出一款四足磁吸式機器人，可沿著船體外壁垂直攀\n爬，進行焊接及噴漆作業。\n\n橋本康彥認為，非人形機器人在革新製造業方面具有更大的潛力，因為這類機器人不僅能\n取代多名工人的工作，還能省去起重機、鷹架等設備。\n\n日本其他機器人大廠負責人對人形機器人的態度也較為保留，但也已開始試水溫。豐田汽\n車則已釋出大舉進軍機器人產業的訊號。\n\n全球最大機器人製造商發那科長期主張「功能重於外型」，但近來也承認人形機器人未來\n在製造業中的角色。另一方面，安川電機去年收購新創公司Tokyo Robotics後，目標是在\n2030年前將人形機器人商業化。\n\n川崎重工業自2015年起便投入開發Kaleido人形機器人，主要瞄準天然災害應變用途。\n\n橋本康彥表示，半導體及汽車業者已表達使用Kaleido人形機器人的興趣，因為這款機器\n人能執行各式各樣的維護工作，例如更換化學品及清潔製程腔體。\n\n他說：「這類工作可能會成為人形機器人的主要應用領域。但即使如此，仍有個問題：人\n形機器人是否真的是最佳解決方案？」\n\n橋本康彥坦言，中國投入資金與工程師研發人形機器人的規模，與全球其他國家相比「完\n全不在同一個層級」，中國機器人開發商的技術能力已「達到高水準」。\n\n中國正加速為人形機器人融入日常生活做準備。中國9個政府部門25日發布文件，涵蓋交\n通運輸、醫療保健、文化及觀光等領域，目標是在2028年前建立全面的產業標準。\n\n川崎重工也正計畫擴大機器人布局，以因應日本人口高齡化帶來的勞動力短缺與社福成本\n壓力。\n\n川崎重工業預計2028年開始銷售兼具陪伴與助理功能的Home LEO機器狗，可提醒長者及失\n智"
     },
     {
-      "board": "Beauty",
-      "title": "[正妹] 安芝儇 聖誕節",
-      "url": "https://www.ptt.cc/bbs/Beauty/M.1798291387.A.C4E.html",
-      "author": "asxc530530",
+      "board": "Stock",
+      "title": "[新聞] 香港AI公司創辦人墜樓亡！疑買ETF慘賠4.2",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798430215.A.747.html",
+      "author": "diefishfish",
       "snapshots": [
         {
-          "time": "06:15",
-          "push_count": 69,
-          "comment_count": 94,
-          "push_n": 70,
-          "boo_n": 1
+          "time": "07:10",
+          "push_count": 89,
+          "comment_count": 158,
+          "push_n": 96,
+          "boo_n": 7
         }
       ],
       "push_count_growth": 0,
-      "latest_push_count": 69,
+      "latest_push_count": 89,
       "top_comments": [
         {
           "type": "推",
-          "user": "FanHalen",
-          "content": "推"
+          "user": "Laizinho",
+          "content": "貪狗-1"
         },
         {
           "type": "推",
-          "user": "a2006003",
-          "content": "怎麼會晃到"
-        },
-        {
-          "type": "推",
-          "user": "johnwu",
-          "content": "這套很瑟耶 戰鬥服?"
-        },
-        {
-          "type": "推",
-          "user": "loser88",
-          "content": "羨慕男友"
-        },
-        {
-          "type": "推",
-          "user": "joejoe14758",
-          "content": "和男友的戰前狀態 特地拍給大家看的"
-        },
-        {
-          "type": "推",
-          "user": "coolhidekimo",
-          "content": "那個奶 絕對是百賢拍的"
-        },
-        {
-          "type": "推",
-          "user": "er520230",
-          "content": "推"
-        },
-        {
-          "type": "推",
-          "user": "MrSherlock",
-          "content": "哇"
-        },
-        {
-          "type": "推",
-          "user": "ww007864",
-          "content": "果然還是男友視角比攝影師視角好多了"
-        },
-        {
-          "type": "推",
-          "user": "dice456",
-          "content": "第三張很明顯拍完就要.."
-        },
-        {
-          "type": "推",
-          "user": "kashnes",
-          "content": "是剛大戰完是吧，手這麼晃"
-        },
-        {
-          "type": "推",
-          "user": "LeehomLee",
-          "content": "男友每次拍照都等不及各種亂拍交差"
-        },
-        {
-          "type": "推",
-          "user": "TopGun2",
-          "content": "https://i.meee.com.tw/sNNB2OE.gif"
-        },
-        {
-          "type": "推",
-          "user": "undertaker77",
-          "content": "頂就好"
-        },
-        {
-          "type": "推",
-          "user": "rich780501",
-          "content": "用力過猛到相機都舉不穩了……"
-        },
-        {
-          "type": "推",
-          "user": "zxc62198644",
-          "content": "讚"
-        },
-        {
-          "type": "推",
-          "user": "PDbear",
-          "content": "好大好晃 都出現殘影了"
-        },
-        {
-          "type": "推",
-          "user": "s155260",
-          "content": "男友手太抖了吧"
-        },
-        {
-          "type": "推",
-          "user": "kukulee",
-          "content": "臀太極品了"
-        },
-        {
-          "type": "推",
-          "user": "sa13961387",
-          "content": "肯定到天亮"
-        }
-      ],
-      "content": "https://i.mopix.cc/3MGNak.jpg\nhttps://i.mopix.cc/NSozXO.jpg\nhttps://i.mopix.cc/LVU81N.jpg\nhttps://i.mopix.cc/uLGeSc.jpg\nhttps://i.mopix.cc/NYdKj5.jpg\nhttps://i.mopix.cc/Qii8x6.jpg\nhttps://i.mopix.cc/qzsb22.jpg\nhttps://i.mopix.cc/ivhYq3.jpg\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 218.166.16.91 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Beauty/M.1798291387.A.C4E.html"
-    },
-    {
-      "board": "Beauty",
-      "title": "[正妹] 珠珠寶貝 上車囉!",
-      "url": "https://www.ptt.cc/bbs/Beauty/M.1798216216.A.F55.html",
-      "author": "asxc530530",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 31,
-          "comment_count": 92,
-          "push_n": 36,
-          "boo_n": 5
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 31,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "chanel1259",
-          "content": "我要開大車"
-        },
-        {
-          "type": "推",
-          "user": "johnwu",
-          "content": "https://imgur.com/6MUNiGh"
-        },
-        {
-          "type": "推",
-          "user": "chiu1998",
-          "content": "砲哥們最慘的聖誕節"
-        },
-        {
-          "type": "推",
-          "user": "bill0829",
-          "content": "瘋狂入珠"
-        },
-        {
-          "type": "推",
-          "user": "Arens5566",
-          "content": "珠珠現在應該很瘋狂的話都說不清楚了"
-        },
-        {
-          "type": "推",
-          "user": "harrybbs",
-          "content": "泡芙哥"
-        },
-        {
-          "type": "推",
-          "user": "jageillolin",
-          "content": "美是真的美，但舞跳的也真的是爛，跟"
-        },
-        {
-          "type": "推",
-          "user": "howard21201",
-          "content": "到處都能看到崩潰的砲哥"
-        },
-        {
-          "type": "推",
-          "user": "derrickx",
-          "content": "珠珠是韓國人，這裡是台灣，不勞中國人"
-        },
-        {
-          "type": "推",
-          "user": "jht",
-          "content": "不是車的形狀了嗎？ 大家可以回家了"
-        },
-        {
-          "type": "推",
-          "user": "tomlee1130",
-          "content": "交通部長正式由周儀翔轉交給珠珠"
-        },
-        {
-          "type": "推",
-          "user": "meta41110",
-          "content": "洨滴滴cd中國人耶0.<"
-        },
-        {
-          "type": "推",
-          "user": "dogdream",
-          "content": "上車瘋狂入珠"
-        },
-        {
-          "type": "推",
-          "user": "cool34",
-          "content": "711是崩潰了嗎? 有什麼好抓不抓起來的"
-        },
-        {
-          "type": "推",
-          "user": "arthur6401",
-          "content": "KC711笑死"
-        },
-        {
-          "type": "推",
-          "user": "Kjartan",
-          "content": "崩潰真的笑死"
-        },
-        {
-          "type": "推",
-          "user": "espresso1",
-          "content": "中國人看表特都能崩潰，扯什麼鬼民族大"
-        },
-        {
-          "type": "推",
-          "user": "aa01081008tw",
-          "content": "看砲哥在各論壇裝不在意真的很好笑"
-        },
-        {
-          "type": "推",
-          "user": "kanokazurin",
-          "content": "http://i.imgur.com/Holosf1.jpg"
-        },
-        {
-          "type": "推",
-          "user": "olalo",
-          "content": "人家只是啦啦隊，不懂有啥好崩的? 當啦啦隊"
-        }
-      ],
-      "content": "https://www.threads.com/@changcheervision/post/DhYHEcXkRL4\nhttps://i.imgur.com/LrtYMjY.jpg\nhttps://i.imgur.com/5QzD8Qn.jpg\nhttps://i.imgur.com/AyCe0p2.jpg\nhttps://i.imgur.com/GELrJ6o.jpg\nhttps://i.imgur.com/XZ5kJEq.jpg\nhttps://i.imgur.com/tr6en2x.jpg\nhttps://i.imgur.com/aw4ceES.jpg\nhttps://i.imgur.com/25uC0RZ.jpg\nhttps://i.imgur.com/kK7Yfz2.jpg\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 175.211.179.58 (韓國)\n※ 文章網址: https://www.ptt.cc/bbs/Beauty/M.1798216216.A.F55.html"
-    },
-    {
-      "board": "home-sale",
-      "title": "Re: [閒聊] 注意一下流動性跟利率",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1798258116.A.267.html",
-      "author": "bustinjieber",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 42,
-          "comment_count": 145,
-          "push_n": 43,
-          "boo_n": 1
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 42,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "jinso7410",
-          "content": "認同A到B B到了買長債即可"
-        },
-        {
-          "type": "推",
-          "user": "SouthEast62",
-          "content": "這邊的空空們很有趣，總以為央行調整放款融通利率唯"
-        },
-        {
-          "type": "推",
-          "user": "FireStarman",
-          "content": "想著讓蟲蟲死光自己進去撿便宜啊"
-        },
-        {
-          "type": "推",
-          "user": "kcy05785",
-          "content": "肖貪阿北："
-        },
-        {
-          "type": "推",
-          "user": "blargelp",
-          "content": "因為他們收入也很低啊。之前在拆解過了，低薪、爸媽名下"
+          "user": "HiuAnOP",
+          "content": "Ai沒跟他說ETF不能亂買嗎@@"
         },
         {
           "type": "推",
           "user": "KrisNYC",
-          "content": "台灣的家富水準很高 所以這種人非常多"
+          "content": "web3.0是加密幣相關 這新聞要小心讀"
         },
         {
           "type": "推",
-          "user": "kage01",
-          "content": "這波AI海嘯開始 從翻譯 程序猿 動畫師 無一倖免"
+          "user": "lipstick",
+          "content": "XD"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "外送不會被 AI取代 先預告在這邊"
+          "user": "jacid",
+          "content": "高點買到記憶體？"
         },
         {
           "type": "推",
-          "user": "drea",
-          "content": "程序員是什麼東東????程式工程師嗎???"
+          "user": "rebel",
+          "content": "閒錢投資 要周轉的錢你也敢拿去買"
         },
         {
           "type": "推",
-          "user": "straggler7",
-          "content": "這版沒有人可以決定利率"
+          "user": "szshiauguei",
+          "content": "大家好 我是will"
         },
         {
           "type": "推",
-          "user": "veter",
-          "content": "怕就去學水電AI不會取代這東西，即使有機器人也不可能在這"
+          "user": "AntiEntropy",
+          "content": "早知入騙局，就別騙自己會賺了"
         },
         {
           "type": "推",
-          "user": "straggler7",
-          "content": "對岸一堆智障無人配送車 和外送無人機"
+          "user": "tomdavis",
+          "content": "主動賠錢 RRRRRRRRRRRRRR"
         },
         {
           "type": "推",
-          "user": "veter",
-          "content": "會修啊多付錢就行，叫老師傅來修順便問一堆其他要不要換的"
+          "user": "soome",
+          "content": "是不是都在看清流君"
         },
         {
           "type": "推",
-          "user": "straggler7",
-          "content": "將來應該是無人機配送+機器人送上樓"
+          "user": "zhantian",
+          "content": "AI投入成本與獲利差距太大補不回來，年前最後逃命.."
         },
         {
           "type": "推",
-          "user": "straggler7",
-          "content": "單趟成本約15~25台幣"
+          "user": "Jeff1989",
+          "content": "買ETF也這麼慘QQ"
         },
         {
           "type": "推",
-          "user": "soulknight",
-          "content": "重點是 板上還一堆垃圾喜歡拿東說西 真的老天沒收是"
+          "user": "Dia149",
+          "content": "買etf都會沒那我怎麼辦"
         },
         {
           "type": "推",
-          "user": "hermitwang",
-          "content": "科技進步，大家都變窮要幹嘛。打電動AI就可以不要吃"
+          "user": "lag123654",
+          "content": "很明顯是樓太高的問題"
         },
         {
           "type": "推",
-          "user": "a1280547",
-          "content": "以後法律規定token只能掛在自然人下面就好了啊"
+          "user": "LipaCat5566",
+          "content": "香港不意外"
         },
         {
           "type": "推",
-          "user": "hermitwang",
-          "content": "這邊講的那麼爽就是群覺得自己很有錢完全不會被AI影"
+          "user": "tw765",
+          "content": "是資金控管的問題，不是賠錢的問題。"
         },
         {
           "type": "推",
-          "user": "bluezoo",
-          "content": "AI機器人會從工廠端的B2B開始，關燈工廠不需要作業員，低"
+          "user": "pqpqpqpq",
+          "content": "大時代演過 但大時代更精彩"
+        },
+        {
+          "type": "推",
+          "user": "Ayasaki0916",
+          "content": "will是你？"
+        },
+        {
+          "type": "推",
+          "user": "jacid",
+          "content": "可能就主題式ETF呀～ 一堆輝達、記憶體，甚至國巨?"
+        },
+        {
+          "type": "推",
+          "user": "cct1121",
+          "content": "買ETF能賠到4E 看來是重壓大爆買"
         }
       ],
-      "content": "※ 引述《mfcke (待退)》之銘言\n: 聖誕夜閒聊一發\n: 最近都在忙處理資產 借貸 金流\n: 目前觀察2027金流會更吃緊\n: 在高利率跟無風險投報五趴的市場\n: 不動產也必須接受本益比考驗\n: 大部分資產都殺一波了\n: 投資客必須做好壓力測試\n: 現在只剩打廣告 洗帳號跟 智障腦空洗版\n: 不多說了\n: 就這樣\n\n還是先說，每個人都應該去了解一下\nOpen AI最新的 商用模型 已到哪步了，\n結合AI自我升級，未來發展已無法預測，\n\n在此宣布 程式語言這門學科正式文組化，\n畢竟 程式語言 本來也就是一種語言，\n現在不用大量翻譯官去解譯跟開發了。\n\n回到 資產價格（不限於房地產），\n其實就是\n升息 vs 通膨 vs 風險 vs 資產帳面價格\n一系列拉扯之下呈現出來的果，\n\nA.正常來說升息是為了降低經濟活動 降通膨，\n無/低風險獲利up 壓縮其他資產的合理估值，\n\nB. 經濟爆破之後，降息循環到來，\n再次加速貨幣持續貶值，加上經濟回溫，\n資產吃 貨幣貶值豆腐、經濟成長果實；\n\nA階段 殺資產估值，B階段 還資產公道，\n房地產因為流動慢的特性，一般持有人\n往往來不及反應就渡過了1～N個循環，\n對於自住、 長期收租型的更是如此。\n\n這波A之後是b，實體經濟無法快速回溫。\n\n因為這波特別的是  資本只鎖定在AI產業，\n而AI短時間 很難轉換成實體經濟發展，\n目前甚至是 純燒資金，壓縮實體經濟，\n造成市場大量‘’貨幣跟資源憑空消失“的狀態，\n各央行也只能升息，去打熱度跟風險，\n但...被殺的當然是所有經濟跟資產，\n\nAI榮景 成因是全世界不計代價的投入，\n犧牲的就是AI除外的99%產業，這是大勢，\n個人樂見其成，只是有很長的陣痛期；\n\n最狠的...\nAI發展可以反哺實體經濟生產力也就罷了，\n可現實恰恰相反，隨著AI發展下去\n短中期的實體經濟只會進一步被爆破，\n\n依靠主腦＞代理＞專項軟體 的模式，\n高 低階白領的缺只會越來越少，\n而且之後又會進化成怎樣 沒人知道；\n\nAI發展到自我循環，工程 驗證需求下降，\n連自己產業的員工都被搞死，夠狠。\n\nAI是一個死循環，也是對現有體制的大考驗，\n但又不可能停下來，雖然很不想承認，\n目前閉源派 確實是不打破框架下的最佳解，\n開源則是可以大幅增加科技的進步，\n兩者各有其優缺點。\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 59.115.225.135 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/home-sale/M.1798258116.A.267.html"
+      "content": "香港AI公司創辦人墜樓亡！疑買ETF慘賠4.2億　逾10人追債\n\n香港AI公司創辦人黃斌（英文名Will）墜樓身亡。（圖／翻攝自鳳凰網）\n\n香港尖沙咀梳士巴利道18號一間飯店，26日發生墜樓事件，一名44歲黃姓男子墜樓，經救護車送往伊利沙伯醫院搶救後不治。警方在現場未發現遺書，目前正調查事件。\n\n據了解，死者為黃斌，英文名Will，是香港一家AI公司的創辦人。他出生於中國大陸，1990年代初期移居香港並在當地就學，之後前往海外升學。他早年與合作夥伴共同創立AI公司，投入AI生成價值相關研究。2024年，他更獲頒第八屆全球華人傑出青年「菁英人物大獎」，肯定其運用Web3.0推動實體經濟發展的成就。\n\n黃斌約10年前與前妻離婚，近年長期承租事發飯店的房間居住，現任女友也曾於聖誕節期間入住。據悉，有人先前將公司4億港元（約16.8億台幣）資金投入一檔ETF（指數股票型基金），導致虧損約1億港元（約4.2億台幣），疑似因此造成公司資金周轉困難。\n另外，近日曾有10多名人士聯繫黃斌，要求他還款。據了解，他原定於昨26日中午與生意夥伴會面，討論如何解決公司財務問題，但最後並未出席，僅向對方表示另有事情需要處理。\n\n直到昨晚6時許，黃斌疑似獨自從飯店房間搭乘電梯前往11樓吸菸區，一邊抽雪茄、一邊喝酒。晚間約7時，他翻越欄杆，墜落至飯店3樓靠近游泳池的平台。現場民眾發現後立即報警，但黃男送醫搶救後仍不幸身亡。\n\n本文獲「香港01」授權轉載\n\n《TVBS新聞網》關心您：\n◎珍愛生命，請再給自己一次機會\n◎生命線：1995| 衛福部諮詢安心專線：1925| 張老師\n專線：1980\n《TVBS新聞網》提醒您：\n◎所有資訊內容僅供參考用途，不構成任何投資建議\n\nhttps://news.tvbs.com.tw/china/4071390\n\nTVBS新聞網報導\n\n作者：香港01｜責任編輯：陳姿瑜\n發佈時間：2026.12.28 08:33\n最後更新時間：2026.12.28 08:33\n\n心得：這是一篇有關於香港公司老闆，疑似因為投資股票失利慘賠4.2億元台幣，跳樓身亡的最新新聞快訊報導，全球股市因為黃仁勳事件之後，起伏波動劇烈，後續盤勢如何，外界高度關注。\n-----\nSent from JPTT on my iPhone\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 27.51.65.114 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798430215.A.747.html"
     },
     {
-      "board": "home-sale",
-      "title": "[新聞] 房市賣壓來了!未來3年全台最多27萬戶新",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1798275753.A.550.html",
-      "author": "ha3810996",
+      "board": "Stock",
+      "title": "Re: [新聞] 大陸微短劇超夯 九成業者仍賠錢 觀眾注意",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798426056.A.285.html",
+      "author": "toro736",
       "snapshots": [
         {
-          "time": "06:15",
-          "push_count": 32,
-          "comment_count": 73,
-          "push_n": 34,
-          "boo_n": 2
+          "time": "07:10",
+          "push_count": 53,
+          "comment_count": 204,
+          "push_n": 63,
+          "boo_n": 10
         }
       ],
       "push_count_growth": 0,
-      "latest_push_count": 32,
+      "latest_push_count": 53,
       "top_comments": [
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "才2%-5%下修空間 是不是看不起阿北"
+          "user": "scott01",
+          "content": "這部真的好看 目前出道第三季 20集 再推薦墨戰 也是"
         },
         {
           "type": "推",
-          "user": "kcy05785",
-          "content": "看到那個2%-5%的數字差點笑出來哈哈哈"
+          "user": "Hina",
+          "content": "蔗部我也有看 不錯"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "https://i.mopix.cc/6ayryT.jpg"
+          "user": "jumpballfan",
+          "content": "這篇上來打廣告的嗎？"
         },
         {
           "type": "推",
-          "user": "kutkin",
-          "content": "不賣就不算賠"
+          "user": "Gavatzky",
+          "content": "《小丑：雙重瘋狂》 最終預估淨虧損約 1.44 億美元"
         },
         {
           "type": "推",
-          "user": "jaricho",
-          "content": "平均一年有9萬戶新成屋"
+          "user": "hosen",
+          "content": "整體產業還是賺錢，創業半年存活率，這不是很正常"
         },
         {
           "type": "推",
-          "user": "sunsamy",
-          "content": "幸好房價在房板只漲不跌！"
+          "user": "magamanzero",
+          "content": "現在是推AI劇嗎XD"
         },
         {
           "type": "推",
-          "user": "capirex",
-          "content": "崩崩"
+          "user": "kensmile",
+          "content": "Ai劇就是趨勢，以後甚至有3D立體"
         },
         {
           "type": "推",
-          "user": "jaricho",
-          "content": "確實 老房不會漏水 當然是買老房"
+          "user": "iamaq18c",
+          "content": "現在這類AI劇 畫面真的不是重點 故事吸引人比較重要"
         },
         {
           "type": "推",
-          "user": "jl40",
-          "content": "這還真是難說 我那26年房 真的一點壁癌都沒"
+          "user": "Hina",
+          "content": "這波影響的 大概一兩年那些豎平劇的小演員啦"
         },
         {
           "type": "推",
-          "user": "newstyle",
-          "content": "10年的新古屋品質比較好，因為大小問題都處理完了"
+          "user": "wekaytw",
+          "content": "2千年 光碟片 網路 a片 成人網站 2千零六年 ai 黃果"
         },
         {
           "type": "推",
-          "user": "luc0919",
-          "content": "房板都只漲不跌的"
+          "user": "CCH2022",
+          "content": "迪士尼那種看起來也是被影響喔"
         },
         {
           "type": "推",
-          "user": "kage01",
-          "content": "同樣都4x年公寓 有的就維護的還不錯 有的看起來就接近廢墟"
+          "user": "iamaq18c",
+          "content": "半年前花20萬 現在只要100塊XDDD"
         },
         {
           "type": "推",
-          "user": "remifentanil",
-          "content": "現在的房子品質有夠差 還賣這麼貴"
+          "user": "RS512",
+          "content": "不怕裝那些app 錢被轉走嗎？"
         },
         {
           "type": "推",
-          "user": "alexstag",
-          "content": "問題只會越來越多，什麼叫處理完了…"
+          "user": "Hina",
+          "content": "那是去裝到\"盜版黃果\""
         },
         {
           "type": "推",
-          "user": "missin",
-          "content": "餘屋貸款大放寬"
+          "user": "magamanzero",
+          "content": "主要是AI能力也越來強了"
         },
         {
           "type": "推",
-          "user": "bustinjieber",
-          "content": "本來的樂觀路徑被AI搞了一波，"
+          "user": "lavign",
+          "content": "卿本紅塵的卻扇詞很絕，「一扇遮面，芙蓉半隱春風後"
         },
         {
           "type": "推",
-          "user": "jl40",
-          "content": "市場萎縮 只能切割切割再切割 分化是好聽的詞"
+          "user": "marx93521",
+          "content": "成本越來越低，但問題還是在流量到底能變現多少錢"
         },
         {
           "type": "推",
-          "user": "sell504387",
-          "content": "每次都說還好 結果解約月月飆新高"
+          "user": "STi2011",
+          "content": "好看嗎 我來看看"
         },
         {
           "type": "推",
-          "user": "Windtears",
-          "content": "請問今年預售屋完工數約估計13萬，明年9萬是在可怕啥麼"
+          "user": "piece1",
+          "content": "目前有持續看就梟除錄！AI劇都一樣，跳的有點快"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "只要有交屋 就是崩的意思"
+          "user": "creambread",
+          "content": "其實同質性問題蠻嚴重的吧 一個故事可以先性轉男女"
         }
       ],
-      "content": "房市賣壓來了！未來3年全台最多27萬戶新屋完工 房仲示警「這類地區」房價恐再跌5％\n\n2026.12.26  10:07  工商時報  郭及天\n\n央行信用管制雖逐步鬆綁，但銀行資金及房貸額度仍吃緊，房貸利率攀升、貸款排撥問題\n未解，加上股市震盪影響購屋信心，實質購屋需求釋出仍受限，永慶房產集團業務總經理\n葉凌棋預估，預期2027年全台買賣移轉棟數約25萬～26萬棟，較2026年持平或小幅量縮，\n房市仍難脫離低量盤整格局。\n\n葉凌棋表示，未來三年全台仍有24萬～27萬戶新屋完工，然而與過去新屋完工時多已銷售\n一空不同，這批新屋預售階段銷售率明顯轉差，建商手中待售餘屋比重恐逐年增加，加重\n成屋市場賣壓。\n\n過去幾年完工交屋的建案，多在房市景氣熱絡時期銷售，預售銷售率可能高達9成以上，\n但是2024年下半年房市景氣反轉以來，全台預售屋每月交易量跌至3,000多件，至今未明\n顯回升，未來幾年陸續完工的建案，建商手中未售戶數增加，完工後的銷售及資金周轉壓\n力將明顯升高。\n\n未來新成屋、屋主轉售及中古屋將相互競爭，尤其前幾年投機炒作盛行、預售推案量龐大\n的新興重劃區，屋主及建商的銷售壓力均將升高。預期2027年整體房價呈平盤整理、區域\n分化格局，供給量大、賣壓沉重的區域，房價仍有2％～5％下修空間。\n\nhttps://www.ctee.com.tw/news/20261226700267-430601\n\n未來三年平均一年有9萬戶新成屋，\n就算少子化嚴重，今年新生兒也超過9萬人吧？\n代表接下來幾年的供給還是趕不上需求！\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 1.172.42.171 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/home-sale/M.1798275753.A.550.html"
+      "content": "其實談賠錢比例早就沒什麼意義了，\n不過是想酸中國時的選擇性數據\n\n因爲製作門檻低，\n數量增加太、太、太多了，\n連以前的真人短劇都報導9成賠錢，\n又何況是數量暴增的AI短劇？\n\n但過去拍真人短劇賠錢時，\n個體可能賠台幣上百萬元，\n現在AI短劇，一堆根本練手玩票，\n個體卻賠不了什麼錢，\n我都想去大陸報名個AI短劇課程，\n花幾萬買token拍個好玩了，\n莫說9成，99.9%賠錢又如何呢？\n\n真正要看的，\n是這塊餅有沒有變大？\n\n這點應該也沒什麼好說了，\n別說同是中文圈的台灣，\n不少以前沒看真人短劇的，\n現在消遣娛樂都變成AI短劇，\n海外中國短劇app的用量也是暴增，\n或許營利模式仍不穩定，\n但餅也早不是以前真人短劇能比的\n\n前陣子剛看完一部\n<卿本紅塵卻相宜>\n28歲美術老師自己一個人做，\n劇本也是自己寫的，\n兩季時長，不到3個月的時間完成，\n紅果累計播放量10億次以上\n\n這是過去能想像的嗎？\n\n只要選擇性挑選，\n想要找到能酸中國的數據很簡單，\n但AI劇今年初才加速發展，\n結果還不到一年就發展到這地步，\n即使商業模式還要不斷驗證調整，\n但這條路注定是大勢所趨了吧\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 211.23.3.56 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798426056.A.285.html"
     },
     {
-      "board": "home-sale",
-      "title": "[閒聊] 買預售這兩年要交屋的 有急著跳腳的嗎？",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1798280420.A.05F.html",
-      "author": "jl40",
+      "board": "Stock",
+      "title": "Re: [新聞] 川崎重工社長：人形機器人難取代專用設備",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798439375.A.403.html",
+      "author": "mystage",
       "snapshots": [
         {
-          "time": "06:15",
-          "push_count": 31,
-          "comment_count": 212,
-          "push_n": 43,
-          "boo_n": 12
+          "time": "07:10",
+          "push_count": 51,
+          "comment_count": 333,
+          "push_n": 55,
+          "boo_n": 1
         }
       ],
       "push_count_growth": 0,
-      "latest_push_count": 31,
+      "latest_push_count": 51,
       "top_comments": [
         {
           "type": "推",
-          "user": "kcy05785",
-          "content": "阿北開始物色可以現金收的第5間了？"
+          "user": "v7q4",
+          "content": "人形機器人 收垃圾時被潑飲料 可以一個後空翻閃掉!"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "https://i.mopix.cc/y7xlx2.jpg"
+          "user": "s555666",
+          "content": "家事也用不到機器人，讓一台吸塵器自己掃地，跟造一"
         },
         {
           "type": "推",
-          "user": "PauZa",
-          "content": "有急的也有想長期抗戰的  都有"
+          "user": "ss2121647",
+          "content": "靠杯喔，我要人形機器人又不是只要他掃地，他還要拖"
         },
         {
           "type": "推",
-          "user": "jaricho",
-          "content": "過去這兩年買虛擬幣的 有急著跳腳嗎？"
+          "user": "s555666",
+          "content": "把你想到的家事都自動化，都比你造一台人形機器人還"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "解約只有占總成交量4% 是要討論個屌"
+          "user": "aatzeng",
+          "content": "那是因為台灣沒有人形機器人, 才這樣酸.."
         },
         {
           "type": "推",
-          "user": "kcy05785",
-          "content": "我群組是真的有人跟仲介未來兩年收週轉不過來的案子"
+          "user": "chigo520",
+          "content": "這樣一般家庭很難普及，非一般家庭請傭人不是更划算"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "2035"
+          "user": "DustToDust",
+          "content": "那就未來 不然你要跟飛機杯機器人做愛嗎"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "4%真的沒啥好討論 拿來開槓差不多"
+          "user": "ss2121647",
+          "content": "照你這要講，是要買多少專用機器人啦？倒不如買人形"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "https://i.mopix.cc/uEnTEh.jpg"
+          "user": "magamanzero",
+          "content": "並沒有 專用才是趨勢"
         },
         {
           "type": "推",
-          "user": "jaricho",
-          "content": "2017喊到現在 房價回去2017了嗎？"
+          "user": "KrisNYC",
+          "content": "同意"
         },
         {
           "type": "推",
-          "user": "FireStarman",
-          "content": "正在跳腳中 阿北救命啊"
+          "user": "wu73",
+          "content": "神學股票"
         },
         {
           "type": "推",
-          "user": "jaricho",
-          "content": "那YT慘賠百萬  還好吧.. 過去半年一堆小白信貸幾百萬 歐"
+          "user": "EvilJustice",
+          "content": "專用就是便宜好維護，根本不需要什麼AI。通用適應環"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "阿北氣噗噗 阿北離題"
+          "user": "aloness",
+          "content": "要機器人就是要完全\"無人化\"了"
         },
         {
           "type": "推",
-          "user": "kcy05785",
-          "content": "我很懂想買但找不到標的的無奈"
+          "user": "cool10528",
+          "content": "不弄人型怎麼一邊做家事一邊摸"
         },
         {
           "type": "推",
-          "user": "kutkin",
-          "content": "一小時不到 兩頁"
+          "user": "duriamon",
+          "content": "人形機器人就像通用GPU，做什麼都可以，人類的世界"
         },
         {
           "type": "推",
-          "user": "sixkeeper",
-          "content": "為啥他是阿伯，這帳號很常發文跟留言，搞不太清楚目的"
+          "user": "DustToDust",
+          "content": "所以魔鬼終結者是未來帶來一顆CPU跟手臂阿"
         },
         {
           "type": "推",
-          "user": "kcy05785",
-          "content": "50幾60歲的不叫阿伯叫啥"
+          "user": "s555666",
+          "content": "人型做不到的事情可多得很，哪來什麼通用？"
         },
         {
           "type": "推",
-          "user": "kglu1114",
-          "content": "ch雙標慣犯，自己曾說不浪費時間看文，忍不住進來就算了"
+          "user": "KrisNYC",
+          "content": "家用的問題是家務沒有產線規劃"
         },
         {
           "type": "推",
-          "user": "zerobx",
-          "content": "魯多SOP：1. 看到有人講會跌 就氣噗噗. 2. 攻擊提出會跌價"
+          "user": "brian040818",
+          "content": "是有多懶 一般人的時間沒那麼值錢好嗎"
         },
         {
           "type": "推",
-          "user": "sixkeeper",
-          "content": "阿伯有四間...那的確可以一直上來聊天哈哈哈"
+          "user": "aloness",
+          "content": "洗衣機應該不會幫你晾衣服啦，微波爐也同理"
         }
       ],
-      "content": "最近解約多 銀行缺銀兩\n對存戶低姿態 對借戶高姿態\n\n鑑價低 成數少 壓年限 不寬限\n配貨貸 高息貸 甚至貸不到\n\n預售開高高 屆時交屋真能有此鑑價？\n\n小弟缺乏這類經驗 特來請教\n預售這兩年要交屋的 真的會急嗎？\n把解約納入選項的因素\n是因爲貸不出？還是因爲怕跌價？\n\n這只是個開始......\n\n※ 編輯: jl40 (124.6.27.72 臺灣), 12/26/2026 18:23:49"
+      "content": "本來工業用就沒有一定要人形，\n現場產線的機械手臂也沒做成人形的。\n\n人形通常就是居家或服務業用，\n去適應原本為人類設置的基礎設施。\n\n然後呢，\n有些應用已經限制人形為大宗了，\n當然可以做別的形狀，\n但稍微違反天性，\n賣的最好的一定還是人形的。\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 39.15.70.130 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Stock/M.1798439375.A.403.html\n※ 編輯: mystage (39.15.70.130 臺灣), 12/28/2026 14:30:54"
+    },
+    {
+      "board": "Stock",
+      "title": "Re: [新聞] 川崎重工社長：人形機器人難取代專用設備",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798437309.A.765.html",
+      "author": "dsrte",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 40,
+          "comment_count": 135,
+          "push_n": 41,
+          "boo_n": 1
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 40,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "zxcvb71",
+          "content": "人形機器人就擺明嘲笑人類，你的工作要被我搶走了"
+        },
+        {
+          "type": "推",
+          "user": "DragonGirl48",
+          "content": "想想看以後無塵室都是機器人那畫面多美好啊"
+        },
+        {
+          "type": "推",
+          "user": "DustToDust",
+          "content": "沒那麼快"
+        },
+        {
+          "type": "推",
+          "user": "EvilJustice",
+          "content": "百年之內，還是人類比較便宜，我們會一直引進便宜的"
+        },
+        {
+          "type": "推",
+          "user": "brian040818",
+          "content": "通用一台要多少 1000萬?"
+        },
+        {
+          "type": "推",
+          "user": "d8917936",
+          "content": "在哪裡買 市面上沒看到啊"
+        },
+        {
+          "type": "推",
+          "user": "magamanzero",
+          "content": "那個最便宜的人形機器人就人類了 本末倒置..."
+        },
+        {
+          "type": "推",
+          "user": "thetide0512",
+          "content": "人力便宜也只是亞洲便宜 歐美人力超貴"
+        },
+        {
+          "type": "推",
+          "user": "rebel",
+          "content": "可以去看宇樹賣多少啊 我記得幾百萬就有"
+        },
+        {
+          "type": "推",
+          "user": "jason88633",
+          "content": "光是「勞動力」需求這個市場就足夠龐大了"
+        },
+        {
+          "type": "推",
+          "user": "EvilJustice",
+          "content": "在城市裡，絕對是雙足"
+        },
+        {
+          "type": "推",
+          "user": "magamanzero",
+          "content": "其實打掃機器人就說明一切了 基本上就專用型"
+        },
+        {
+          "type": "推",
+          "user": "Brioni",
+          "content": "365d/24h 還不會請假、不用勞健保"
+        },
+        {
+          "type": "推",
+          "user": "rebel",
+          "content": "人性就符合你現有的環境不用改 你不會為了買台機器"
+        },
+        {
+          "type": "推",
+          "user": "Brioni",
+          "content": "人形機器人你就想能取代移工，就知道市場有多大"
+        },
+        {
+          "type": "推",
+          "user": "vr60267",
+          "content": "馬斯克希望最終壓在2萬美元(造價) 一台國產車價"
+        },
+        {
+          "type": "推",
+          "user": "atpx",
+          "content": "很多人沒注意到24/7，是要雇用三個人來輪的"
+        },
+        {
+          "type": "推",
+          "user": "allenmusic",
+          "content": "為什麼要取代人力一定要人形？能四隻腳四隻手反而穩"
+        },
+        {
+          "type": "推",
+          "user": "s555666",
+          "content": "現代工廠是配合機器設計的，人類負責操控機器而已，"
+        },
+        {
+          "type": "推",
+          "user": "Brioni",
+          "content": "兩隻腳可以爬樓梯，4隻腳成本多一倍"
+        }
+      ],
+      "content": "因為人形機器人，看中的是各種地形，都能適應，還有居家照護，居家服務的需求\n\n現在軟體agent 漸漸能幫忙處理很多事情\n\n機器人推出，相當於是\"實體agent\"\n\n要做個木工家具，他腦中有設計圖，給他材料和工具，就能按圖施工，做出來\n\n做個簡易水電，簡易泥作，家事也行，因為這些都能用訓練資料，訓練到知道怎麼做。\n\n只要把機器人的動作，訓練到符合需求\n\n真正的市場在普通家庭，需要的是\"通用型\"的機器agent，能處理各種雜事的機器agent\n\n不是在工廠，工廠用機械手臂就好，但是沒人會買一支機械手臂回家，\n\n只能做某種任務，其他完全不會，而且還不能移動\n\n還想到很多，家裡長輩需要學習太極拳 或是伸展操，\n\n機器agent 馬上連上LLM，知道各種動作怎麼做，然後示範給你看\n\n家裡想要吃某種菜餚，機器agent 馬上連上llm，搜尋製作步驟，連眉角都查的到\n\n然後按步驟做出菜餚\n\n或者自己找影片學會了 然後跟訓練資料對照檢查無誤，\n\n再來教你 或是製作\n\n※ 引述《wu73 (4年行政到位，8年新北蛋)》之銘言：\n: 原文標題： 川崎重工社長：人形機器人難取代專用設備　量產效益有限\n: 原文連結： https://www.cna.com.tw/news/ait/202612280065.aspx\n: 發布時間： 2026/12/28 11:22（12/28 11:30 更新）\n: 記者署名：編譯：陳昱婷\n: 原文內容：人形機器人示意圖。（圖取自Pixabay圖庫）\n: https://i.urusai.cc/nt0O8.jpg\n: 川崎重工業社長橋本康彥警告，中國那些會跳舞、後空翻的人形機器人，能否徹底改變製\n: 造業遭到過度炒作，且前景仍充滿變數。人形機器人可能淪為「樣樣通、樣樣鬆」的產品\n: 。\n: 英國「金融時報」（Financial Times）報導，橋本康彥認為，美國與中國企業競相讓人\n: 形機器人在工廠執行量產作業的競賽「幾乎毫無意義」，並對這項目前最熱門的AI投資領\n: 域背後的商業邏輯提出質疑。\n: 橋本康彥表示，人形機器人開發商認為通用型機器人在量產線上的表現能優於專用硬體，\n: 這想法是錯的。\n: 他說：「不知為何，一提到機器人，只要它們能跳舞、做出令人驚豔的動作，大家就理所\n: 當然地認為它們無所不能。但到目前為止，還沒有任何一個實際案例，證明人形機器人已\n: 能應用於量產作業。因此，我們選擇從真正能投入實際工作的機器人著手。」\n: 川崎重工業計劃運用58年來累積的機器人製造經驗，測試智慧型機器，並提升自家飛機、\n: 直升機及船舶工廠的生產效率，之後再將相關技術銷售給其他企業。\n: 受惠於國防支出增加，以及燃氣渦輪機和晶片製造機器人銷售暢旺，川崎重工業股價於2\n: 月創下歷史新高。公司預估，本會計年度營收將達2.6兆日圓（約新台幣5300億元），營\n: 業利益則為1850億日圓。\n: 然而，川崎重工業今年發行新股及可轉換公司債，籌資近2000億日圓，以支應機器人、國\n: 防及氫能領域的成長計畫，此後股價已下跌約兩成。\n: 為振興日本造船業，川崎重工業已研發出一款四足磁吸式機器人，可沿著船體外壁垂直攀\n: 爬，進行焊接及噴漆作業。\n: 橋本康彥認為，非人形機器人在革新製造業方面具有更大的潛力，因為這類機器人不僅能\n: 取代多名工人的工作，還能省去起重機、鷹架等設備。\n: 日本其他機器人大廠負責人對人形機器人的態度也較為保留，但也已開始試水溫。豐田汽\n: 車則已釋出大舉進軍機器人產業的訊號。\n: 全球最大機器人製造商發那科長期主張「"
+    },
+    {
+      "board": "Beauty",
+      "title": "[正妹] 你的校花 白上咲花",
+      "url": "https://www.ptt.cc/bbs/Beauty/M.1798418713.A.C80.html",
+      "author": "asxc530530",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 36,
+          "comment_count": 50,
+          "push_n": 36,
+          "boo_n": 0
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 36,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "Dubufan0528",
+          "content": "實用"
+        },
+        {
+          "type": "推",
+          "user": "wglhe",
+          "content": "無碼讚"
+        },
+        {
+          "type": "推",
+          "user": "drive1793",
+          "content": "只有讚"
+        },
+        {
+          "type": "推",
+          "user": "H122859603",
+          "content": "漂亮"
+        },
+        {
+          "type": "推",
+          "user": "luvcom99",
+          "content": "這麼好，可以白上校花"
+        },
+        {
+          "type": "推",
+          "user": "hans7192",
+          "content": "看過她FC2  很難想像她的條件需要拍FC2"
+        },
+        {
+          "type": "推",
+          "user": "s155260",
+          "content": "在台價35k"
+        },
+        {
+          "type": "推",
+          "user": "yamaha0428",
+          "content": "她無碼太多，根本不須要LTX"
+        },
+        {
+          "type": "推",
+          "user": "jack0216",
+          "content": "超讚der"
+        },
+        {
+          "type": "推",
+          "user": "rgo",
+          "content": "太多阿伯欺負她了，老人專業戶"
+        },
+        {
+          "type": "推",
+          "user": "jamessytba",
+          "content": "這個顏 金價喜美麥"
+        },
+        {
+          "type": "推",
+          "user": "rick5404",
+          "content": "有fc2車號嗎?"
+        },
+        {
+          "type": "推",
+          "user": "dogcatking",
+          "content": "有點像櫻空桃？不過櫻空桃大勝"
+        },
+        {
+          "type": "推",
+          "user": "asdhahaha",
+          "content": "這個不是上次來台灣賣被抓到嗎"
+        },
+        {
+          "type": "推",
+          "user": "toolittle",
+          "content": "超頂"
+        },
+        {
+          "type": "推",
+          "user": "Legend871216",
+          "content": "讚讚讚"
+        },
+        {
+          "type": "推",
+          "user": "u0121246",
+          "content": "來台灣的時候用過，讚讚"
+        },
+        {
+          "type": "推",
+          "user": "Hosh",
+          "content": "為啥他還買得到螺旋的MVA300 羨慕"
+        },
+        {
+          "type": "推",
+          "user": "cms1717698",
+          "content": "眼睛從來沒睜開過"
+        },
+        {
+          "type": "推",
+          "user": "hmt17",
+          "content": "白上 日向なつ 望月つぼみ 水川えみる"
+        }
+      ],
+      "content": "https://i.mopix.cc/UkFnnG.jpg\nhttps://i.mopix.cc/Sroi1L.jpg\nhttps://i.mopix.cc/uWTDBh.jpg\nhttps://i.mopix.cc/tMvTno.jpg\nhttps://i.mopix.cc/6W2jVB.jpg\nhttps://i.mopix.cc/3dUotu.jpg\nhttps://i.mopix.cc/6AIRwS.jpg\nhttps://i.mopix.cc/4lCGgu.jpg\nhttps://i.mopix.cc/ckaQt7.jpg\nhttps://i.mopix.cc/2m4OsH.jpg\nhttps://i.mopix.cc/wVo1kM.jpg\nhttps://i.mopix.cc/UWMTMH.jpg\nhttps://i.mopix.cc/7f8jJ4.jpg\nhttps://i.mopix.cc/kCff6m.jpg\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 27.247.228.178 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Beauty/M.1798418713.A.C80.html"
+    },
+    {
+      "board": "Beauty",
+      "title": "[正妹] 姜仁卿 沒穿內褲直播",
+      "url": "https://www.ptt.cc/bbs/Beauty/M.1798363937.A.5D7.html",
+      "author": "ReiKuromiya",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 25,
+          "comment_count": 36,
+          "push_n": 28,
+          "boo_n": 3
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 25,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "johnwu",
+          "content": "要讓她親臉最好排第一位 XDD"
+        },
+        {
+          "type": "推",
+          "user": "asxc530530",
+          "content": "寵粉王"
+        },
+        {
+          "type": "推",
+          "user": "sam78530",
+          "content": "的確有看到微微駱駝"
+        },
+        {
+          "type": "推",
+          "user": "theclgy2001",
+          "content": "他的話我信"
+        },
+        {
+          "type": "推",
+          "user": "thigefe",
+          "content": "嗯，這個膝蓋，好"
+        },
+        {
+          "type": "推",
+          "user": "somebody1025",
+          "content": "怎麼又胖了？"
+        },
+        {
+          "type": "推",
+          "user": "DPP48",
+          "content": "我放大了"
+        },
+        {
+          "type": "推",
+          "user": "jimmytaipei",
+          "content": "韓妹就是敬業"
+        },
+        {
+          "type": "推",
+          "user": "YesAsia",
+          "content": "敬業"
+        },
+        {
+          "type": "推",
+          "user": "Matix1211",
+          "content": "有指控茶爸給太少嗎？"
+        },
+        {
+          "type": "推",
+          "user": "Toy17",
+          "content": "真的很寵粉 福利給好滿"
+        },
+        {
+          "type": "推",
+          "user": "mmkuo",
+          "content": "說真的 我覺得她很清楚自己的優勢和客群也"
+        },
+        {
+          "type": "推",
+          "user": "fight40520",
+          "content": "敬業"
+        },
+        {
+          "type": "推",
+          "user": "g987669",
+          "content": "敬業"
+        },
+        {
+          "type": "推",
+          "user": "annawat",
+          "content": "敬業"
+        },
+        {
+          "type": "推",
+          "user": "gg86300",
+          "content": "敬業"
+        },
+        {
+          "type": "推",
+          "user": "sean0212",
+          "content": "還是瘦的時候好，胖的留給你們"
+        },
+        {
+          "type": "推",
+          "user": "keroro01",
+          "content": "敬業"
+        },
+        {
+          "type": "推",
+          "user": "a2914436",
+          "content": "推"
+        },
+        {
+          "type": "推",
+          "user": "asdfzx",
+          "content": "肉身菩薩就是推"
+        }
+      ],
+      "content": "本人說法沒穿內褲\n\nhttps://i.urusai.cc/TCuGv.jpg\nhttps://i.urusai.cc/r1dhp.jpg\nhttps://i.urusai.cc/wKhke.jpg\nhttps://i.urusai.cc/Phskm.jpg\nhttps://i.urusai.cc/W016H.jpg\nhttps://i.urusai.cc/V2XGJ.jpg\nhttps://i.urusai.cc/nQfzV.jpg\nhttps://i.urusai.cc/rYYHA.jpg\nhttps://i.urusai.cc/09vMy.jpg\nhttps://i.urusai.cc/dVQ9M.jpg\nhttps://i.urusai.cc/0lxBZ.jpg\nhttps://i.urusai.cc/CwRSL.jpg\nhttps://i.urusai.cc/Ovb7V.jpg\nhttps://i.urusai.cc/GkLJq.jpg\nhttps://i.urusai.cc/IzMDK.jpg\nhttps://i.urusai.cc/zuhb2.jpg\n\n直播公司耶誕活動\nhttps://i.urusai.cc/soFcw.jpg\nhttps://i.urusai.cc/7eRej.jpg\nhttps://i.urusai.cc/Kn4qD.jpg\nhttps://i.urusai.cc/gAYxy.jpg\nhttps://i.urusai.cc/m8K6N.jpg\nhttps://i.urusai.cc/mrcTn.jpg\nhttps://i.urusai.cc/kGuSt.jpg\nhttps://i.urusai.cc/iriDI.jpg\nhttps://i.urusai.cc/InPa1.jpg\nhttps://i.urusai.cc/nTQh1.jpg\nhttps://i.urusai.cc/4ckhG.jpg\nhttps://i.urusai.cc/jOZMF.jpg\nhttps://i.urusai.cc/9bqnt.jpg\n\nhttps://vod.sooplive.com/player/215921793\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 49.218.92.237 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Beauty/M.1798363937.A.5D7.html"
+    },
+    {
+      "board": "Beauty",
+      "title": "[正妹] 韓妹 朱古力奶chocoletmilkk",
+      "url": "https://www.ptt.cc/bbs/Beauty/M.1798367162.A.E43.html",
+      "author": "sixty0213",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 25,
+          "comment_count": 45,
+          "push_n": 25,
+          "boo_n": 0
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 25,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "copy",
+          "content": "onlyfans多人 是她嗎？"
+        },
+        {
+          "type": "推",
+          "user": "yymmbbtt",
+          "content": "樓上是關鍵字嗎？"
+        },
+        {
+          "type": "推",
+          "user": "jay663213928",
+          "content": "她的作品都有碼掉臉吧？"
+        },
+        {
+          "type": "推",
+          "user": "theclgy2001",
+          "content": "史上最會搖 連日本AV都沒他厲害"
+        },
+        {
+          "type": "推",
+          "user": "theclgy2001",
+          "content": "怎麼確定是本人？？"
+        },
+        {
+          "type": "推",
+          "user": "imshingfan",
+          "content": "就是被抓到本人才沒拍的啊  本人社群"
+        },
+        {
+          "type": "推",
+          "user": "asdfg5435",
+          "content": "超會搖"
+        },
+        {
+          "type": "推",
+          "user": "hiel0248",
+          "content": "關鍵字"
+        },
+        {
+          "type": "推",
+          "user": "luvcom99",
+          "content": "有關鍵字嗎"
+        },
+        {
+          "type": "推",
+          "user": "harrybbs",
+          "content": "頂爆了 這身材"
+        },
+        {
+          "type": "推",
+          "user": "feedcat",
+          "content": "求關鍵字"
+        },
+        {
+          "type": "推",
+          "user": "hgclnh3",
+          "content": "那串英文在飛機可以找到"
+        },
+        {
+          "type": "推",
+          "user": "a23002001",
+          "content": "求關鍵字"
+        },
+        {
+          "type": "推",
+          "user": "oa0416",
+          "content": "關鍵字就標題的英文啦"
+        },
+        {
+          "type": "推",
+          "user": "sl824623",
+          "content": "這個讚"
+        },
+        {
+          "type": "推",
+          "user": "wu0119",
+          "content": "求上車"
+        },
+        {
+          "type": "推",
+          "user": "theclgy2001",
+          "content": "而且還4p 沒安全措施 前男友應該上輩"
+        },
+        {
+          "type": "推",
+          "user": "aries5420",
+          "content": "太讚"
+        },
+        {
+          "type": "推",
+          "user": "hjgx",
+          "content": "已經搜不到了"
+        },
+        {
+          "type": "推",
+          "user": "PecoSmiling",
+          "content": "不知道她拍的多不多 只抓到30G"
+        }
+      ],
+      "content": "https://i.mopix.cc/GDBUvC.jpg\nhttps://i.mopix.cc/b2W01w.jpg\nhttps://i.mopix.cc/GYagdT.jpg\nhttps://i.mopix.cc/0m67yy.jpg\nhttps://i.mopix.cc/l6npGp.jpg\nhttps://i.mopix.cc/biyk1p.jpg\nhttps://i.mopix.cc/PWgMcB.jpg\nhttps://i.mopix.cc/xnowgY.jpg\nhttps://i.mopix.cc/Q368Iq.jpg\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 101.8.81.105 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/Beauty/M.1798367162.A.E43.html"
     },
     {
       "board": "home-sale",
@@ -1569,15 +1576,15 @@
       "author": "jl40",
       "snapshots": [
         {
-          "time": "06:15",
-          "push_count": 27,
-          "comment_count": 81,
-          "push_n": 27,
-          "boo_n": 0
+          "time": "07:10",
+          "push_count": 53,
+          "comment_count": 229,
+          "push_n": 55,
+          "boo_n": 2
         }
       ],
       "push_count_growth": 0,
-      "latest_push_count": 27,
+      "latest_push_count": 53,
       "top_comments": [
         {
           "type": "推",
@@ -1684,243 +1691,363 @@
     },
     {
       "board": "home-sale",
-      "title": "[新聞] 房市買氣降、新屋供給卻居高不下！預售解",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1798249997.A.9CC.html",
-      "author": "jl40",
+      "title": "[閒聊] 木工、泥作、水電都要被取代了？住宅走向",
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1798395082.A.49E.html",
+      "author": "kage01",
       "snapshots": [
         {
-          "time": "06:15",
-          "push_count": 20,
-          "comment_count": 100,
-          "push_n": 24,
-          "boo_n": 4
+          "time": "07:10",
+          "push_count": 22,
+          "comment_count": 64,
+          "push_n": 22,
+          "boo_n": 0
         }
       ],
       "push_count_growth": 0,
-      "latest_push_count": 20,
+      "latest_push_count": 22,
       "top_comments": [
         {
           "type": "推",
           "user": "jinso7410",
-          "content": "回防雙北"
+          "content": "鋼筋都有預鑄工法 其他不意外"
         },
         {
           "type": "推",
-          "user": "alfi2016",
-          "content": "https://i.verb.tw/yxisWBgC.jpg"
+          "user": "ruve",
+          "content": "現在各種缺工，被推往工廠模組化製造也是不得不吧"
         },
         {
           "type": "推",
-          "user": "sernidle",
-          "content": "想想金龍海嘯剛出來就腳底抹油的人真的很幸運 現在流動"
+          "user": "z5411",
+          "content": "模組化不就是因為找不到人 XD"
         },
         {
           "type": "推",
-          "user": "garlos",
-          "content": "誰會買會崩的資產 笑死"
+          "user": "bogy26",
+          "content": "不是 是因為人買不起老破小"
+        },
+        {
+          "type": "推",
+          "user": "stanley79429",
+          "content": "現在很流行海外系統櫃了，便宜品質又好，台灣設個"
+        },
+        {
+          "type": "推",
+          "user": "mainword",
+          "content": "如果物件方方正正的，也不要求作太複雜的外型，系統櫃"
+        },
+        {
+          "type": "推",
+          "user": "stanley79429",
+          "content": "現在很多設計師都在搞海外系統櫃了，這是趨勢..."
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "ikea買一買 沒在找木工"
+        },
+        {
+          "type": "推",
+          "user": "a123454698",
+          "content": "對岸數量能蓋到崩盤的原因之一就是預鑄"
         },
         {
           "type": "推",
           "user": "jinso7410",
-          "content": "https://i.mopix.cc/0UxeRQ.jpg"
+          "content": "量大不管什麼商品都會崩 勿忘overbooking"
         },
         {
           "type": "推",
-          "user": "sernidle",
-          "content": "銀行也知道未來一大堆房子要拋出來賣銀行也會怕未來脫手"
+          "user": "bettybuy",
+          "content": "很AI的文章 但能解決缺工很讚 可是修繕還是要人力阿"
         },
         {
           "type": "推",
-          "user": "small91051",
-          "content": "當然要趁低點買啊"
+          "user": "kcwu1234",
+          "content": "餐廳服務生都外勞，趕回去就沒人了"
         },
         {
           "type": "推",
-          "user": "sernidle",
-          "content": "好標的還是會比較抗跌甚至微漲 至於蛋白蛋殼蛋屎FOMO買"
+          "user": "e2000",
+          "content": "空空：炒房少子化滅國。眾人反問：這麼憂國憂民，那你生幾"
+        },
+        {
+          "type": "推",
+          "user": "PTTMAXQQ",
+          "content": "搞笑嗎 站在消費者的立場是好事啊"
+        },
+        {
+          "type": "推",
+          "user": "bustinjieber",
+          "content": "還是要現場組裝，模組化也早就行之有年，"
+        },
+        {
+          "type": "推",
+          "user": "SouthEast62",
+          "content": "所謂的模組化就表示只要在規格範圍內，還是有局部彈"
+        },
+        {
+          "type": "推",
+          "user": "mqhung",
+          "content": "這樣子下來房仲也高機率可以被取代誒"
+        },
+        {
+          "type": "推",
+          "user": "e2000",
+          "content": "模組化設計啊，以前電子業常見的手法，現在各行各業實業都"
+        },
+        {
+          "type": "推",
+          "user": "PTIMIKE",
+          "content": "我也以為是住紙箱"
+        },
+        {
+          "type": "推",
+          "user": "chigo520",
+          "content": "標準化施工快，但不會比較便宜，老闆又賺翻了"
+        }
+      ],
+      "content": "最近看到一篇文章\n\nhttps://www.myhousing.com.tw/p/324832/\n\n木工、泥作、水電都要被取代了？住宅走向工廠製造　傳統裝修面臨轉型\n\n【M傳媒／房產中心報導】\n\n營建缺工、工資上漲，讓住宅興建及室內裝修面臨成本壓力。過去裝潢一間房子，需要木\n工、泥作、水電及油漆等工班輪流進場，如今從廚房、浴室、系統櫃到地板及天花板，都\n能將部分加工程序移至工廠完成，再運往現場組裝，甚至整個住宅空間都能採用模組化工\n法興建。\n\n內政部建築研究所已投入建築模組化及預鑄工法研究，透過建築資訊模型（BIM）整合設\n計、製造與施工流程，改善營建人力短缺及工期延宕問題。\n\n六大住宅預製應用　減少現場加工\n\n一、整體模組化廚房\n\n廚房櫃體、檯面及設備可提前規劃，在工廠完成部分加工，再到現場安裝及銜接水電管線\n。格局相近的大型住宅建案，更有機會透過標準化規格提高施工效率。\n\n二、系統櫃\n\n板材裁切、封邊及鑽孔等工序在工廠完成，現場主要進行組裝、固定及收邊，減少部分傳\n統木作產生的粉塵與噪音。\n\n三、整體衛浴\n\n透過預製底盤、牆板及天花板組成浴室空間。依建築研究所2022年調查，整體衛浴依面積\n不同，組裝時間約4至8小時，但不包含所有前置工程及後續管線銜接作業。\n\n四、乾式架高地板\n\n利用支撐構件及地板面材組合，部分系統可預留管線配置空間，減少濕式施工。不過，地\n板承重、隔音、防潮及室內高度仍須事先評估。\n\n五、模組化天花板\n\n將骨架及面板製作成組件，依現場條件安裝。若採可拆卸設計，日後冷氣、照明或管線維\n修，有機會避免大面積拆除裝潢。\n\n六、整體模組化住宅\n\n將部分結構、牆體及室內設備整合成空間單元，於工廠製造後運往工地吊裝。但仍須考量\n基地條件、結構安全、運輸及相關建築法規，並非工廠製造的房子就能免申請建照。\n\n傳統工班不會消失　工作內容可能改變\n\n工廠預製的普及，可能減少部分現場裁切、泥作及重複性加工工作，但住宅施工仍需要現\n場丈量、設備安裝、水電銜接、防水處理及品質檢查。\n\n未來工班除了傳統施工技術，也需要熟悉模組安裝、精密丈量及不同設備間的整合方式。\n\n對裝修業者而言，競爭力可能從單純依靠人力及施工經驗，逐漸轉向工廠製造、現場安裝\n及整體工程管理能力。\n\n施工快不代表比較便宜　十年後能不能修更重要\n預製工法雖有減少現場工時的機會，但工廠設備、運輸、吊裝及客製化設計同樣需要成本\n。\n\n住戶還須考慮設備尺寸及零件相容性。如果廚房、浴室或地板採用特殊規格，日後原廠停\n產或業者退場，維修及更換可能面臨困難。\n\n建築研究所也將可拆卸、模組化的地板及牆體列為循環建築的研究推廣方向，提升住宅更\n新與材料再利用的彈性。\n\n住宅工業化不只是讓房子蓋得更快，更重要的是讓房子住了十年、二十年之後，仍然容易\n維修及更新，而不必每次翻修都全部打掉重做。\n\n資料來源：\n\n內政部建築研究所｜建築模組化工程實證與推廣計畫\n\n內政部建築研究所｜集合住宅導入整體衛浴的關鍵技術及工法之調查研究\n\n內政部建築研究所｜循環建築設計整合標準化及數位化評估之研究\n\n全國法規資料庫｜建築法\n\n以後住宅工業化 減少對師傅的需求依賴\n不過說會被取代是否也太誇張\n想想可能只有木工的系統櫃 衣櫃 廚具可以先裁切 現場組裝收編\n泥作可能整體衛浴和卡扣地板\n\n這樣看來可能水電油漆比較不會被取代？\n另外台灣老屋那麼多 市場龐大\n光是這些老屋就沒辦法標準化了吧\n大家怎麼看\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 1.162.178.142 (臺灣)\n※ 文章網址: https:"
+    },
+    {
+      "board": "home-sale",
+      "title": "Re: [請益] AI會對房地產有什麼影響?",
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1798434729.A.BA5.html",
+      "author": "orz811017",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 22,
+          "comment_count": 89,
+          "push_n": 21,
+          "boo_n": 0
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 22,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "fluffyradish",
+          "content": "人類還有幾集變電池QQ"
         },
         {
           "type": "推",
           "user": "tpta45855",
-          "content": "慘慘慘"
+          "content": "機器人要是成真 台灣經濟就完蛋啦 美國不會要台奴了"
         },
         {
           "type": "推",
-          "user": "sernidle",
-          "content": "未來的變現性 流動性 增值性 保值性大幅惡化 要套利還是"
+          "user": "quiet93",
+          "content": "機器人很貴又會壞掉"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "事實就是K型房市 阿北別睜眼說瞎話"
+          "user": "tpta45855",
+          "content": "會產生貧富差距的不只是人類 就連國家之間也會"
         },
         {
           "type": "推",
-          "user": "smalmal",
-          "content": "以後一年少二三十萬人 購屋的力道會小很多"
+          "user": "soulknight",
+          "content": "黃猴子要什麼機器人啊？你還是認份當你的黃猴子就好了"
         },
         {
           "type": "推",
-          "user": "jinso7410",
-          "content": "https://i.mopix.cc/wFRxRk.jpg"
+          "user": "quiet93",
+          "content": "你覺得50萬就值得買一個機器人做家事？！"
         },
         {
           "type": "推",
-          "user": "lantimes",
-          "content": "台北市捷運10分鐘路程的20年屋有降價嗎"
+          "user": "quiet93",
+          "content": "他動作慢，下樓買好早餐他還沒做好"
         },
         {
           "type": "推",
-          "user": "a26573633",
-          "content": "我覺得就看要賣多少而已吧，市場差的時候賣太貴就是賣"
+          "user": "soulknight",
+          "content": "我說的不是你，我說的是那黃猴子"
         },
         {
           "type": "推",
-          "user": "VSshow",
-          "content": "就接盤力道變小，誰要進場？...現在情況是連前幾年投資客"
+          "user": "quiet93",
+          "content": "就想要解決少子化的問題啊，結果先大幅降低大家工作的時"
         },
         {
           "type": "推",
-          "user": "straggler7",
-          "content": "沒進場的就不用買了 已經上車的恭喜"
+          "user": "quiet93",
+          "content": "服務業勞工都變成機器人，奧客還能對機器人發脾氣嗎，對"
         },
         {
           "type": "推",
-          "user": "kusomanfcu",
-          "content": "結果你說的都是已經賣掉正常交屋的"
+          "user": "soulknight",
+          "content": "要做到威爾史密斯電影演那樣子的機器人還早得很，光是"
         },
         {
           "type": "推",
-          "user": "Charlie0710",
-          "content": "真的是大家現在寧願選雙北也不要買中南部了..."
+          "user": "quiet93",
+          "content": "就是因為都有掃地機器人又有洗碗機了，還有什麼家事要做X"
+        },
+        {
+          "type": "推",
+          "user": "kuosos520",
+          "content": "真的要學一學炒菜"
+        },
+        {
+          "type": "推",
+          "user": "CharleneTsai",
+          "content": "我希望有自動洗頭+洗澡機"
+        },
+        {
+          "type": "推",
+          "user": "CharleneTsai",
+          "content": "我覺得GG製程反而跟製藥有點像 物理之牆就擺在那"
+        },
+        {
+          "type": "推",
+          "user": "bustinjieber",
+          "content": "對岸 尤其深圳其實都已經實現了，"
+        },
+        {
+          "type": "推",
+          "user": "abc5555990",
+          "content": "機器人AI世界 我們這一代不可能 看看就好"
+        },
+        {
+          "type": "推",
+          "user": "CharleneTsai",
+          "content": "回到這篇原文 土地跟原料會是未來的關鍵"
+        },
+        {
+          "type": "推",
+          "user": "bustinjieber",
+          "content": "能夠活在這個時代很幸福，保持敬畏即可，"
+        },
+        {
+          "type": "推",
+          "user": "Mazda6",
+          "content": "少子化突然變成應付AI取代最好的對策"
+        }
+      ],
+      "content": "看看figure 機器人上週已經啟動loop工作坊\n\n400台機器人同時學習做家事5分鐘大家集體sync\n\n機器人居住面積是遠小於人類的，一個充電頭就好了XD，\n\n現在數位AI已經從一兩年前的網頁前端、全端\n\n全面入侵到系統、軟韌體、EDA、數位設計\n\n我在狗家部門已經一年多沒招人、只有裁員\n\n大家都覺得工作的能見度只有三個月到半年\n\n現在改code做實驗太簡單了\n\n唯一問題review的工作到底要不要丟給AI\n\n不信任不丟的話，人類reviewer就是最大瓶頸\n\n也是普遍公司目前唯一有價值的工作\n\n但前沿實驗室早就都丟給AI做了，所以遲早沒救\n\n台灣目前唯一有價值的大概就是半導體製造\n\n但很多也是半導體設計的如MTK可能要抖了\n\n我已經一票同學想去GG了XD\n\n按照這種進展明後年搞不好就有大量實體機器人上市\n\n五到十年內機器人應該會出現在台灣街頭\n\n那未來也不需要什麼移工\n\n少子化就少子化，反正有電就有勞動力\n\n都更量能也不是問題，就是建商會管量控價\n\n繼承潮 都更 少子化 大概新的一波都市回歸會發生吧\n\n總需求變小+財富集中，市郊、小宅可能要抖了\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 114.32.1.140 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/home-sale/M.1798434729.A.BA5.html\n\n失敬試失敬 原來是魯大叔\n\n當歐美市場飽和後 市場終究要找地方傾銷阿\n\n看看工業革命英國紡織業還不是傾銷到世界各地\n\n連印度都只能改種棉花當原物料市場了\n\nAI進步速度是指數的 充電根本不是問題 人類也要睡覺8小時才能醒著16小時不是嗎\n\n50萬能幫我家事我肯定買\n\n存在必合理 一堆廠商在開發通用機器人 想想為什麼好嗎\n\n世間上還有很多事情可以體驗，而且體驗這種事情是ai沒辦法給你的\n\n美食旅遊等等的 家事我已經做到膩了\n\n然後50萬家事機器人根本超便宜\n\n200萬特斯拉都一堆人買了 我上上週交車 滿滿的人潮\n\n根本FSD在台灣都沒開放\n\n那幹嘛人人要有掃地機機器人 洗碗機 反正兩三個人也沒幾個碗 住十來坪自己吸地就好\n\n說穿了就是懶  別一直槓了阿姨\n※ 編輯: orz811017 (104.135.194.116 臺灣), 12/28/2026 13:45:41\n※ 編輯: orz811017 (104.135.194.116 臺灣), 12/28/2026 13:59:49"
+    },
+    {
+      "board": "home-sale",
+      "title": "[賣/新北/林口]A9南勢低總價大套房，賠錢出售",
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1798341322.A.F29.html",
+      "author": "ptthypocrite",
+      "snapshots": [
+        {
+          "time": "07:10",
+          "push_count": 22,
+          "comment_count": 56,
+          "push_n": 24,
+          "boo_n": 2
+        }
+      ],
+      "push_count_growth": 0,
+      "latest_push_count": 22,
+      "top_comments": [
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "南勢 唉"
+        },
+        {
+          "type": "推",
+          "user": "benny3579",
+          "content": "價格稍微殺一下還ok 啦 之後租給工程師接盤"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "不在公車動線上..."
+        },
+        {
+          "type": "推",
+          "user": "childeviler2",
+          "content": "有點距離，南勢三街去了"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "一樣偏遠的話  三發嵐海 4年屋可以買到2/1/1"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "然後多一個機械車位"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "價格定位有點尷尬"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "我還以為有改什麼"
+        },
+        {
+          "type": "推",
+          "user": "NodeWay",
+          "content": "南勢宿舍真的滿微妙的 如果是近A9會很好賣 即使貴了點"
+        },
+        {
+          "type": "推",
+          "user": "container",
+          "content": "樓上現在新北市全新透天應該跟日本原廠冷氣壓縮機一樣"
         },
         {
           "type": "推",
           "user": "CCOOGG",
-          "content": "再吹再買啊"
+          "content": "這只是開始 林口要回測一坪20萬了"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "所以林口森美墅 15戶要賣十年"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "你從垂直看中華很遠 但旁邊就文化三路"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "透天...冠宸雲天下 知築蒔岳"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "那照你這樣的標準 何不買中山路？"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "兩個圈外的比機能..."
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "0-5年買賣分佈圖"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "扯遠了 會提三發嵐海就是假設1000萬能平替什麼而已"
+        },
+        {
+          "type": "推",
+          "user": "bogy26",
+          "content": "55萬住工業區"
+        },
+        {
+          "type": "推",
+          "user": "kutkin",
+          "content": "不然你去看公車有幾個班次"
         }
       ],
-      "content": "https://www.myhousing.com.tw/n/n01/323448/\n\n房市買氣降、新屋供給卻居高不下！預售解約件數增175.8％\n刊登日期｜2026-12-23\n作者｜謝曉菁\n\n房市交易降溫，新屋完工潮卻還在持續。永慶房產集團預估，2027年至2029年全台將有24\n萬至27萬戶新屋完工，加上2026年1至10月全台預售屋解約件數較2024年同期增加175.8％\n；其中，台中、台南解約件數及金額增幅均逾4倍。在新屋供給及解約物件重新釋出的雙\n重壓力下，部分區域恐面臨更大的去化及房價修正壓力。\n\n永慶房產集團業務總經理葉凌棋表示，根據內政部統計月報資料，2026年1至10月全台住\n宅使用執照核發量達11.1萬戶，雖較去年同期減少8％，但全年預估仍有13.2萬戶，連續3\n年站上13萬戶大關，顯示新屋完工量仍處於高檔。\n\n葉凌棋指出，儘管近期建商推案及開工態度轉趨保守，但過去幾年住宅開工量較大，若以\n開工後3年完工估算，2027年至2029年全台仍將有24萬至27萬戶新屋完工。在預售屋交易\n低迷、建商待售餘屋增加的情況下，供給量較大、購屋需求相對不足的區域，將面臨較大\n的銷售壓力。\n\n除了新屋完工潮，預售屋解約情況也值得關注。統計顯示，2026年1至10月全台預售屋解\n約件數及解約總金額，較2024年同期分別增加175.8％及159.9％。進一步觀察七都表現，\n以中南部解約增幅最為明顯，其中台中、台南的解約件數及金額增幅均逾4倍。\n\n葉凌棋分析，部分解約件數較多的區域或建案，過去投資性買盤較為活躍，當市場對房價\n上漲的預期轉變，加上交屋後須承擔房貸及持有成本，部分買方可能選擇提前認賠解約，\n以避免後續資金負擔及潛在跌價損失。\n\n不過，各區域的供需條件不同，新屋完工量及預售屋解約件數增加，並不代表房價將全面\n下跌。葉凌棋認為，未來在大量新屋完工及解約物件重新釋出的情況下，過去推案量大、\n投資性買盤較多，且自住需求相對不足的區域，房價修正壓力將更為明顯。\n\n心得：\n今年全台移轉棟數可能不到26萬\n2027年至2029年全台將有24萬至27萬戶新屋完工 解約數不斷攀升 光是靠開價創高能挽回\n頹勢？\n\n建商此刻最怕人踩人 這會一發不可收拾\n萬事都具備了 擋得住嗎？ 繼續看下去\n\nhttps://i.mopix.cc/JxDUn5.jpg\n\n這只是個開始......\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 39.14.16.79 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/home-sale/M.1798249997.A.9CC.html"
-    },
-    {
-      "board": "home-sale",
-      "title": "[閒聊] A7的7是7字頭的7？",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1798219334.A.79C.html",
-      "author": "icemaydays",
-      "snapshots": [
-        {
-          "time": "06:15",
-          "push_count": 20,
-          "comment_count": 64,
-          "push_n": 27,
-          "boo_n": 7
-        }
-      ],
-      "push_count_growth": 0,
-      "latest_push_count": 20,
-      "top_comments": [
-        {
-          "type": "推",
-          "user": "NodeWay",
-          "content": "不過大家都知道開價是開爽的 要開多少都可以"
-        },
-        {
-          "type": "推",
-          "user": "quiet93",
-          "content": "拖到台地上的社宅都完工，不會比較輕鬆吧"
-        },
-        {
-          "type": "推",
-          "user": "quiet93",
-          "content": "2028台地上會新增近2200戶社宅"
-        },
-        {
-          "type": "推",
-          "user": "jinso7410",
-          "content": "空空以為預售屋跟中古屋一樣 開價打八折成交"
-        },
-        {
-          "type": "推",
-          "user": "clvin",
-          "content": "空仔從開價2字頭被打臉到7，還活著啊？"
-        },
-        {
-          "type": "推",
-          "user": "stanly3092",
-          "content": "也就是87的7"
-        },
-        {
-          "type": "推",
-          "user": "ptthypocrite",
-          "content": "當然是7字頭的7"
-        },
-        {
-          "type": "推",
-          "user": "kutkin",
-          "content": "有成屋實價這個數再說"
-        },
-        {
-          "type": "推",
-          "user": "z19890506",
-          "content": "等2033之後 成屋陸續成交6字頭，包牌空空又會改說法繼"
-        },
-        {
-          "type": "推",
-          "user": "HNCB2880",
-          "content": "公園 市場 寶雅 麥當勞 不知道要拖多久"
-        },
-        {
-          "type": "推",
-          "user": "kutkin",
-          "content": "2033年 各位還在不在這板都是問題"
-        },
-        {
-          "type": "推",
-          "user": "Mulsanne",
-          "content": "甲山林也一千多戶"
-        },
-        {
-          "type": "推",
-          "user": "kutkin",
-          "content": "https://i.mopix.cc/J0uuED.jpg"
-        },
-        {
-          "type": "推",
-          "user": "kutkin",
-          "content": "fomo仔背後都有故事的"
-        },
-        {
-          "type": "推",
-          "user": "kutkin",
-          "content": "如果19沒買也沒什麼錯，只是人的局限"
-        },
-        {
-          "type": "推",
-          "user": "Alkaline865",
-          "content": "不現在趕快敲盤子 等到塭仔圳潤泰國泰華固大量推案"
-        },
-        {
-          "type": "推",
-          "user": "kutkin",
-          "content": "新北可以一直快速公車連發"
-        },
-        {
-          "type": "推",
-          "user": "blargelp",
-          "content": "已經退守到要拿合宜宅的價格自慰囉"
-        },
-        {
-          "type": "推",
-          "user": "kutkin",
-          "content": "我知道那是合宜宅呀"
-        },
-        {
-          "type": "推",
-          "user": "NodeWay",
-          "content": "A7雖然擠了點但還是海放山腳"
-        }
-      ],
-      "content": "沒唬爛\n人家就是開7字頭\n之前我說我接到的電話就是7字頭起跳\n還有人特地私訊來罵我唬爛\n我真的無言實話實說提供你資訊還要被罵\n\nhttps://i.imgur.com/K0Pqh6u.jpeg\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 111.83.32.168 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/home-sale/M.1798219334.A.79C.html"
+      "content": "本人同意並願意遵守現行法律、本站使用者條款、本站各級規定、本板所有規範，\n本人願意為本文內容負責，並保証本文內容皆詳盡屬實，若違反相關規範，願受處分。本\n文僅授權發表於PTT實業坊，未經同意不得轉載至其它網站，否則得視情況提出告訴。\n\n建物門牌： 新北市林口區\n\n房屋屋齡：  約0.2年\n\n房屋類型： 華廈\n\n所在樓層： 本案在4樓/共 7樓\n\n房屋坪數\n建物權狀：　18.03坪\n主建物　：　10.67坪\n附屬建物：　1.4坪\n共同使用：　5.96坪\n車位　　：　坪\n\n建物權狀是否包含車位坪數：Y\n\n土地權狀： 坪\n\n格局　　： 1房 2廳 1衛 1陽台\n\n開價　　： 999萬元\n\n停車位　： 無\n\n交通　　： 南勢三街、南勢三街70巷\n\n本物件附近地址實價登錄 ：https://i.imgur.com/BjayoWD.jpeg\n\n[圖]\n\n(依開頭說明文字查詢之)\n本物件兩年內上一筆實價登錄：https://i.imgur.com/KDzQuIk.jpeg\n\n照片連結： (僅得有本物件之截圖)\n\nhttps://i.imgur.com/Za9Lfp4.jpeg\nhttps://i.imgur.com/PdNatv4.jpeg\nhttps://i.imgur.com/CdM5WDA.jpeg\nhttps://i.imgur.com/hYRg1Pt.jpeg\nhttps://i.imgur.com/oUSdfwX.jpeg\nhttps://i.imgur.com/CNXcpBb.jpeg\n\n其他介紹：\n\n這間位於林口南勢的築禾築玥\n廢話不多說，屋主當初買978 \n目前售價僅999萬元\n全社區188戶，只有一個門牌為套房格局（６戶）\n非常稀有的戶型\n低總價大套房（客、餐廳）\n本來屋主是打算當退休宅\n但後續考量後，還是留在原本的生活圈比較習慣\n鄰近南勢國小\n車程至未來新北國際 AI+ 智慧園區僅約六分鐘\n期待您的蒞臨賞屋\n\n聯絡資訊：行動電話\n\n銷售來源：房屋仲介\n\n林冠宇 ：0972-757263（請說是從ptt看到的）\n銷售來源：房屋仲介\n永慶不動產－南崁中山長春店（興富程動產有限公司）\n公司地址　：桃園市蘆竹區長春路88號\n公司電話　：03-3111941\n經紀人姓名：高維德 - 不動產經紀人（108）桃市經字第001722號\n營業員姓名：林冠宇 - 102登字第253300號\n收費方式　：2%\n\n--\n※ 發信站: 批踢踢實業坊(ptt.cc), 來自: 1.34.79.48 (臺灣)\n※ 文章網址: https://www.ptt.cc/bbs/home-sale/M.1798341322.A.F29.html\n※ 編輯: ptthypocrite (1.34.79.48 臺灣), 12/27/2026 17:00:35"
     }
   ]
 }
